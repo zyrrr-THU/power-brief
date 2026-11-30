@@ -1,0 +1,1347 @@
+{
+ "version": "2.2.1",
+ "date": "2026-11-30",
+ "mode": "rule",
+ "provider": null,
+ "highlights": [
+  "西藏阿里地区首个风电项目全容量并网发电",
+  "国家能源局主要负责人与吉尔吉斯斯坦能源部部长召开中吉电力政企工作组第一次会议",
+  "海尔新能源亮相″一带一路″能源部长会议，智慧能源方案获多国好评"
+ ],
+ "concept": {
+  "term": "五大发电集团",
+  "explain": "华能、大唐、华电、国家能源集团、国家电投，是国内装机规模最大的央企发电企业。"
+ },
+ "stocks": [
+  {
+   "code": "sh600900",
+   "name": "长江电力",
+   "group": "水电",
+   "price": 30.96,
+   "pct": -0.83,
+   "trend5": [
+    31.64,
+    31.96,
+    31.8,
+    31.22,
+    30.96
+   ],
+   "week_pct": -1.24,
+   "alert": false,
+   "market": "A股",
+   "time": "20261130114516",
+   "news": [],
+   "anns": []
+  },
+  {
+   "code": "sh600011",
+   "name": "华能国际",
+   "group": "火电",
+   "price": 7.53,
+   "pct": -2.96,
+   "trend5": [
+    7.74,
+    7.73,
+    7.78,
+    7.76,
+    7.53
+   ],
+   "week_pct": -2.71,
+   "alert": false,
+   "market": "A股",
+   "time": "20261130114503",
+   "news": [
+    "8b58aaf63492"
+   ],
+   "anns": []
+  },
+  {
+   "code": "sh600795",
+   "name": "国电电力",
+   "group": "火电",
+   "price": 5.33,
+   "pct": -1.11,
+   "trend5": [
+    5.42,
+    5.38,
+    5.42,
+    5.39,
+    5.33
+   ],
+   "week_pct": -1.66,
+   "alert": false,
+   "market": "A股",
+   "time": "20261130114515",
+   "news": [],
+   "anns": []
+  },
+  {
+   "code": "sh600027",
+   "name": "华电国际",
+   "group": "火电",
+   "price": 5.06,
+   "pct": -1.75,
+   "trend5": [
+    5.23,
+    5.16,
+    5.16,
+    5.15,
+    5.06
+   ],
+   "week_pct": -3.62,
+   "alert": false,
+   "market": "A股",
+   "time": "20261130114507",
+   "news": [
+    "9ac2331b2d46"
+   ],
+   "anns": []
+  },
+  {
+   "code": "sh601991",
+   "name": "大唐发电",
+   "group": "火电",
+   "price": 4.5,
+   "pct": 0.45,
+   "trend5": [
+    4.48,
+    4.31,
+    4.3,
+    4.48,
+    4.5
+   ],
+   "week_pct": -0.44,
+   "alert": false,
+   "market": "A股",
+   "time": "20261130114503",
+   "news": [],
+   "anns": []
+  },
+  {
+   "code": "sh601985",
+   "name": "中国核电",
+   "group": "核电",
+   "price": 9.76,
+   "pct": -1.21,
+   "trend5": [
+    10.05,
+    9.91,
+    9.87,
+    9.88,
+    9.76
+   ],
+   "week_pct": -0.2,
+   "alert": false,
+   "market": "A股",
+   "time": "20261130114501",
+   "news": [],
+   "anns": []
+  },
+  {
+   "code": "sz003816",
+   "name": "中国广核",
+   "group": "核电",
+   "price": 4.67,
+   "pct": 1.52,
+   "trend5": [
+    4.61,
+    4.63,
+    4.62,
+    4.6,
+    4.67
+   ],
+   "week_pct": 0.86,
+   "alert": false,
+   "market": "A股",
+   "time": "20261130114503",
+   "news": [],
+   "anns": []
+  },
+  {
+   "code": "sh600905",
+   "name": "三峡能源",
+   "group": "新能源",
+   "price": 3.13,
+   "pct": -0.63,
+   "trend5": [
+    3.12,
+    3.1,
+    3.1,
+    3.15,
+    3.13
+   ],
+   "week_pct": -2.19,
+   "alert": false,
+   "market": "A股",
+   "time": "20261130114517",
+   "news": [],
+   "anns": []
+  },
+  {
+   "code": "sh601012",
+   "name": "隆基绿能",
+   "group": "新能源",
+   "price": 10.93,
+   "pct": -0.36,
+   "trend5": [
+    11.0,
+    10.92,
+    10.69,
+    10.97,
+    10.93
+   ],
+   "week_pct": -0.36,
+   "alert": false,
+   "market": "A股",
+   "time": "20261130114511",
+   "news": [],
+   "anns": []
+  },
+  {
+   "code": "sz300274",
+   "name": "阳光电源",
+   "group": "储能/逆变器",
+   "price": 75.9,
+   "pct": -1.76,
+   "trend5": [
+    73.62,
+    70.49,
+    70.7,
+    77.26,
+    75.9
+   ],
+   "week_pct": 8.07,
+   "alert": false,
+   "market": "A股",
+   "time": "20261130114454",
+   "news": [],
+   "anns": []
+  },
+  {
+   "code": "sz300750",
+   "name": "宁德时代",
+   "group": "储能/电池",
+   "price": 214.89,
+   "pct": -0.46,
+   "trend5": [
+    227.37,
+    208.42,
+    204.22,
+    215.89,
+    214.89
+   ],
+   "week_pct": -5.5,
+   "alert": false,
+   "market": "A股",
+   "time": "20261130114433",
+   "news": [],
+   "anns": []
+  },
+  {
+   "code": "sh600406",
+   "name": "国电南瑞",
+   "group": "电网设备",
+   "price": 24.55,
+   "pct": -1.05,
+   "trend5": [
+    24.72,
+    24.6,
+    24.59,
+    24.81,
+    24.55
+   ],
+   "week_pct": -1.48,
+   "alert": false,
+   "market": "A股",
+   "time": "20261130114520",
+   "news": [],
+   "anns": []
+  },
+  {
+   "code": "hk00836",
+   "name": "华润电力",
+   "group": "港股",
+   "price": 19.6,
+   "pct": -0.31,
+   "trend5": [
+    19.31,
+    19.09,
+    19.51,
+    19.66,
+    19.64
+   ],
+   "week_pct": 0.82,
+   "alert": false,
+   "market": "港股",
+   "time": "2026/11/30 11:30:15",
+   "news": [],
+   "anns": []
+  },
+  {
+   "code": "hk01816",
+   "name": "中广核电力",
+   "group": "港股",
+   "price": 3.315,
+   "pct": 0.91,
+   "trend5": [
+    3.335,
+    3.28,
+    3.345,
+    3.285,
+    3.32
+   ],
+   "week_pct": -2.21,
+   "alert": false,
+   "market": "港股",
+   "time": "2026/11/30 11:29:56",
+   "news": [],
+   "anns": []
+  },
+  {
+   "code": "hk00916",
+   "name": "龙源电力",
+   "group": "港股",
+   "price": 5.31,
+   "pct": -0.75,
+   "trend5": [
+    5.26,
+    5.19,
+    5.235,
+    5.35,
+    5.325
+   ],
+   "week_pct": 0.19,
+   "alert": false,
+   "market": "港股",
+   "time": "2026/11/30 11:30:22",
+   "news": [],
+   "anns": []
+  }
+ ],
+ "items": [
+  {
+   "id": "b9b72c297165",
+   "title": "西藏阿里地区首个风电项目全容量并网发电",
+   "url": "http://www.cnenergynews.cn/article/4UEXKFmHHIz",
+   "source": "中国能源新闻网",
+   "origin": "中国能源新闻网",
+   "published": null,
+   "category": "市场与电价",
+   "score": 11.3,
+   "summary": "",
+   "why": "",
+   "terms": [
+    {
+     "term": "并网",
+     "explain": "电站接入电网开始送电。全容量并网指全部机组都接入。"
+    }
+   ],
+   "watch_hit": [],
+   "coverage": 4,
+   "also": [
+    "中电新闻·新能源",
+    "手机新浪网",
+    "新浪财经"
+   ],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [],
+   "topic_info": []
+  },
+  {
+   "id": "5bfb0b1a2131",
+   "title": "国家能源局主要负责人与吉尔吉斯斯坦能源部部长召开中吉电力政企工作组第一次会议",
+   "url": "https://www.nea.gov.cn/20261129/bf88983b2b2d4ec6850501b101d042d7/c.html",
+   "source": "能源局·工作动态",
+   "origin": "能源局·工作动态",
+   "published": "2026-11-29T10:35:54+00:00",
+   "category": "政策法规",
+   "score": 10.27,
+   "summary": "11月26日，中国国家能源局局长王宏志在青岛会见吉尔吉斯斯坦能源部部长雷斯别科夫，双方共同召开中吉电力政企工作组第一次会议。 王宏志表示，中吉能源合作呈现蓬勃发展的良好态势。中方愿按照两国元首确定的战略方向，与吉方继续共同努力，推动中吉能源",
+   "why": "",
+   "terms": [],
+   "watch_hit": [],
+   "coverage": 1,
+   "also": [],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [],
+   "topic_info": []
+  },
+  {
+   "id": "7cbc78120ba3",
+   "title": "海尔新能源亮相″一带一路″能源部长会议，智慧能源方案获多国好评",
+   "url": "https://k.sina.com.cn/article_1709712454_65e8244600101quwn.html?from=tech&subch=otech",
+   "source": "政策·山东",
+   "origin": "手机新浪网",
+   "published": "2026-11-27T19:55:02+00:00",
+   "category": "政策法规",
+   "score": 8.9,
+   "summary": "11月25日至27日，由国家能源局、山东省人民政府联合主办的第四届“一带一路”能源部长会议在青岛举办，2026国际能源技术装备展览会同期举行。国家能源局、山东省人民政府有关领导、80多个国家的能源部长、驻华使节和高级别代表，国际组织负责人及",
+   "why": "",
+   "terms": [],
+   "watch_hit": [],
+   "coverage": 2,
+   "also": [
+    "中国能源新闻网"
+   ],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "正式文件",
+   "deadline": null,
+   "topics": [],
+   "topic_info": []
+  },
+  {
+   "id": "3c25e0da846b",
+   "title": "我国核电领域首个自主可控的三维工厂设计软件“核枢龙宸”发布",
+   "url": "https://tech.ifeng.com/c/8yRyjlyYsdJ",
+   "source": "搜索·核电氢能",
+   "origin": "凤凰网科技",
+   "published": "2026-11-29T09:01:26+00:00",
+   "category": "新能源与储能",
+   "score": 8.44,
+   "summary": "IT之家 11 月 29 日消息，据中央广播电视总台中国之声，我国核电领域首个自主可控的三维工厂设计软件 ——“核枢龙宸”今天（29 日）正式发布。 一座百万千瓦级核电机组背后，是上千人的研发设计团队，数据的一致性容不得半点差错。而有了这套",
+   "why": "",
+   "terms": [],
+   "watch_hit": [],
+   "coverage": 7,
+   "also": [
+    "DoNews",
+    "中国新闻网",
+    "中国科技网",
+    "新浪网"
+   ],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [
+    "核电核准与建设"
+   ],
+   "topic_info": [
+    {
+     "name": "核电核准与建设",
+     "prior": 12,
+     "last": "2026-11-27"
+    }
+   ]
+  },
+  {
+   "id": "f86efdf54bd7",
+   "title": "国家能源局发布《 “人工智能+”能源试点项目清单》",
+   "url": "http://www.cnenergynews.cn/article/4UEa1mGhCEW",
+   "source": "中国能源新闻网",
+   "origin": "中国能源新闻网",
+   "published": null,
+   "category": "政策法规",
+   "score": 7.7,
+   "summary": "",
+   "why": "",
+   "terms": [],
+   "watch_hit": [],
+   "coverage": 1,
+   "also": [],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [],
+   "topic_info": []
+  },
+  {
+   "id": "c39a7540e6fb",
+   "title": "228.3万千瓦！浙江台州2026年Q4分布式光伏可开放容量公布",
+   "url": "https://www.ne21.com/news/show-234805.html",
+   "source": "政策·浙江",
+   "origin": "世纪新能源网",
+   "published": "2026-11-27T04:19:44+00:00",
+   "category": "政策法规",
+   "score": 7.7,
+   "summary": "浙江省台州市发改委公布了该市2026年四季度各县(市、区)分布式光伏可开放容量信息明细表 11月26日，浙江省台州市发改委公布了该市2026年四季度各县(市、区)分布式 光伏 可开放容量信息明细表，共包含10个县(市、区)，新能源消纳风险预",
+   "why": "",
+   "terms": [
+    {
+     "term": "新能源消纳",
+     "explain": "风光发的电能否被用掉。电网送不出去或用不掉就会“弃风弃光”，消纳率是重要指标。"
+    },
+    {
+     "term": "分布式光伏",
+     "explain": "装在屋顶、园区等用户附近的小型光伏，自发自用、余电上网，与大型地面电站相对。"
+    }
+   ],
+   "watch_hit": [],
+   "coverage": 1,
+   "also": [],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [],
+   "topic_info": []
+  },
+  {
+   "id": "4d58d94d1cc4",
+   "title": "赋能“一带一路”能源合作｜海辰储能HeroEE项目入选国家级最佳实践案例",
+   "url": "https://www.ne21.com/news/show-234817.html",
+   "source": "政策·山东",
+   "origin": "世纪新能源网",
+   "published": "2026-11-27T06:14:48+00:00",
+   "category": "政策法规",
+   "score": 7.7,
+   "summary": "此次获奖，是对海辰储能技术研发、产品创新及海外市场应用成果的认可，也彰显了企业以创新储能技术助力“一带一路”能源合作的积极成效。 11月25—27日，由国家能源局与山东省人民政府联合主办的第四届“一带一路”能源部长会议在青岛举行。国家能源局",
+   "why": "",
+   "terms": [],
+   "watch_hit": [],
+   "coverage": 1,
+   "also": [],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [],
+   "topic_info": []
+  },
+  {
+   "id": "36e89e20cbdf",
+   "title": "机制电价必然退出前的投资决策",
+   "url": "https://www.ne21.com/news/show-234963.html",
+   "source": "搜索·电力政策",
+   "origin": "世纪新能源网",
+   "published": "2026-11-30T03:33:19+00:00",
+   "category": "市场与电价",
+   "score": 7.68,
+   "summary": "机制电价不会突然取消，而会在未来10—12年里逐批到期、逐省缩量 核心判断： 机制电价不会突然取消，而会在未来10—12年里逐批到期、逐省缩量，个别海上风电类别为14—15年。真正的风险不是它消失，而是把它当成永久收入来估值。所有新能源资产",
+   "why": "",
+   "terms": [
+    {
+     "term": "机制电价",
+     "explain": "新能源全面入市后，政府通过竞价确定的一个“保底参考价”，市场价低于它时补差、高于它时退还，稳定新能源项目收益预期。"
+    },
+    {
+     "term": "海上风电",
+     "explain": "建在海上的风电场，风资源好、靠近东部负荷中心，但建设和运维成本更高。"
+    }
+   ],
+   "watch_hit": [],
+   "coverage": 1,
+   "also": [],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [
+    "机制电价竞价"
+   ],
+   "topic_info": [
+    {
+     "name": "机制电价竞价",
+     "prior": 15,
+     "last": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "id": "cd4977d62300",
+   "title": "中国工程院院士李立浧建议电力市场引入碳核算",
+   "url": "https://www.sxcoal.com/news/detail/2127242403297529857",
+   "source": "搜索·电力政策",
+   "origin": "中国煤炭资源网",
+   "published": "2026-11-30T03:24:45+00:00",
+   "category": "市场与电价",
+   "score": 7.67,
+   "summary": "据每日经济新闻消息，11月29日，在成都举行的2026天府碳中和论坛上，中国工程院院士李立浧提出，应逐步把碳元素纳入电力市场核算体系，使风光新能源在与煤电的市场比较中体现减排优势。他同时判断，完善相关市场机制设计不会推高终端电价，当前新能源",
+   "why": "",
+   "terms": [],
+   "watch_hit": [],
+   "coverage": 1,
+   "also": [],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [
+    "煤电与煤价"
+   ],
+   "topic_info": [
+    {
+     "name": "煤电与煤价",
+     "prior": 8,
+     "last": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "id": "9ac2331b2d46",
+   "title": "多空辩论更新：华电国际5亿元中票利率1.79%，电价能否对冲电量下滑",
+   "url": "https://stock.stockstar.com/RB2026113000009007.shtml",
+   "source": "搜索·电价",
+   "origin": "证券之星",
+   "published": "2026-11-30T03:20:05+00:00",
+   "category": "市场与电价",
+   "score": 7.66,
+   "summary": "证券之星多空辩论数据显示，本次增量来自华电国际关于中期票据发行的公告，属融资成本与债务结构层面的边际信息。更新后 方向维持中性偏空，置信度维持中 ，多空票数维持偏多5票、中性3票、偏空5票，净读数0；核心分化仍在于电价回升能否对冲电量下滑，",
+   "why": "",
+   "terms": [],
+   "watch_hit": [],
+   "coverage": 1,
+   "also": [],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [],
+   "topic_info": []
+  },
+  {
+   "id": "8c8140a60afd",
+   "title": "并网喜报 | 易储数智宁夏吴忠同心储能电站并网成功！锻造塞上大容量储能高地",
+   "url": "https://mcn.solarbe.com/news/20261130/50040387.html",
+   "source": "搜索·储能",
+   "origin": "碳索储能网",
+   "published": "2026-11-30T02:24:04+00:00",
+   "category": "市场与电价",
+   "score": 7.59,
+   "summary": "11月28日，深圳易储数智能源集团有限公司（以下简称“易储数智”）再传捷报： 由集团投资建设的宁夏吴忠同心300MW/600MWh储能电站项目（以下简称“昌远第一储能电站”）成功并网！ 作为易储数智在宁夏顺利并网的第三座大型储能项目，昌远第",
+   "why": "",
+   "terms": [
+    {
+     "term": "并网",
+     "explain": "电站接入电网开始送电。全容量并网指全部机组都接入。"
+    }
+   ],
+   "watch_hit": [],
+   "coverage": 1,
+   "also": [],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [
+    "新型储能政策与项目"
+   ],
+   "topic_info": [
+    {
+     "name": "新型储能政策与项目",
+     "prior": 44,
+     "last": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "id": "08e8a21e2780",
+   "title": "我国首个核电设计“源头工具”发布",
+   "url": "https://www.yicai.com/brief/103458891.html",
+   "source": "搜索·核电氢能",
+   "origin": "第一财经",
+   "published": "2026-11-29T08:59:00+00:00",
+   "category": "新能源与储能",
+   "score": 7.24,
+   "summary": "打开微信，点击底部的“发现”， 使用“扫一扫”即可将网页分享至朋友圈。 16:59 【我国首个核电设计“源头工具”发布】据央视新闻，我国核电领域首个自主可控的三维工厂设计软件——“核枢龙宸”今天（29日）正式发布。要知道，一座百万千瓦级核电",
+   "why": "",
+   "terms": [],
+   "watch_hit": [],
+   "coverage": 4,
+   "also": [
+    "东方财富",
+    "央视网",
+    "富途牛牛"
+   ],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [
+    "核电核准与建设"
+   ],
+   "topic_info": [
+    {
+     "name": "核电核准与建设",
+     "prior": 12,
+     "last": "2026-11-27"
+    }
+   ]
+  },
+  {
+   "id": "9f7817fb6f25",
+   "title": "海口一吊车触碰高压线四周冒白烟 南方电网回应",
+   "url": "https://news.china.com/socialgd/10000169/20261130/49919451.html",
+   "source": "搜索·电网",
+   "origin": "中华网",
+   "published": "2026-11-30T03:32:45+00:00",
+   "category": "电网与技术",
+   "score": 6.68,
+   "summary": "用微信扫描二维码 分享至好友和朋友圈 近日，海南海口，一吊车吊臂触碰高压线，车身四周冒白烟。南方电网客服电力部门工作人员称，核查后确认是10千伏线路导线被吊机碰到，由此引发故障，已经完成抢修，下午两点左右恢复供电。 昨天(18日)，起吊重量",
+   "why": "",
+   "terms": [],
+   "watch_hit": [
+    "南方电网"
+   ],
+   "coverage": 1,
+   "also": [],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [],
+   "topic_info": []
+  },
+  {
+   "id": "8b58aaf63492",
+   "title": "华能国际、运达股份成立新能源科技公司",
+   "url": "https://wap.cj.sina.cn/7x24/5246930",
+   "source": "搜索·发电集团",
+   "origin": "新浪网",
+   "published": "2026-11-30T02:41:18+00:00",
+   "category": "新能源与储能",
+   "score": 6.61,
+   "summary": "华能国际、运达股份成立新能源科技公司_7x24快讯_新浪财经 新浪财经客户端 你永远在大事现场 打开APP 华能国际、运达股份成立新能源科技公司 企查查APP显示，近日，华能峰河（邯郸市磁县）新能源科技有限责任公司成立，法定代表人为刘兴晖，",
+   "why": "",
+   "terms": [],
+   "watch_hit": [
+    "华能"
+   ],
+   "coverage": 1,
+   "also": [],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [],
+   "topic_info": []
+  },
+  {
+   "id": "8ec83090c403",
+   "title": "“三角梅”绽放 南方电网深圳供电局保供电技术体系向新图强",
+   "url": "http://paper.people.com.cn/rmrb/pc/content/202611/30/content_30193743.html",
+   "source": "搜索·电网",
+   "origin": "人民日报",
+   "published": "2026-11-30T01:27:17+00:00",
+   "category": "电网与技术",
+   "score": 6.51,
+   "summary": "人民日报 2026年11月30日\r\n\t\t\t\t\t\t\tMon 2025年3月，南方电网深圳供电局保供电方案最终版双组“两供三备”环网拓扑图出炉：3座变电站引出的供电线路向三侧延展，恰似三角梅花瓣；居中的储能与车网互动节点向内收拢，如同花蕊聚能，",
+   "why": "",
+   "terms": [],
+   "watch_hit": [
+    "南方电网"
+   ],
+   "coverage": 1,
+   "also": [],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [
+    "电力供需与用电量"
+   ],
+   "topic_info": [
+    {
+     "name": "电力供需与用电量",
+     "prior": 15,
+     "last": "2026-11-28"
+    }
+   ]
+  },
+  {
+   "id": "bbf4aca01223",
+   "title": "云南省首个！大唐云南滇西高海拔风电 “以大代小” 项目首批机组顺利并网㊹",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCUXlHN2Z0cnB0NWlFdnRUQkYweGJfZXV4WXEybWJ0ZTRreEZoOW03NzhhSHNQUkI4Nk1VZXZHLWozZzZseHNINjJEd1ZtNXFDY0xtdFRfb0xlNVE?oc=5",
+   "source": "搜索·新能源",
+   "origin": "国际风电网",
+   "published": "2026-11-27T06:15:12+00:00",
+   "category": "新能源与储能",
+   "score": 5.6,
+   "summary": "",
+   "why": "",
+   "terms": [
+    {
+     "term": "并网",
+     "explain": "电站接入电网开始送电。全容量并网指全部机组都接入。"
+    }
+   ],
+   "watch_hit": [],
+   "coverage": 3,
+   "also": [
+    "凤凰网",
+    "昆明信息港"
+   ],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [],
+   "topic_info": []
+  },
+  {
+   "id": "f9fac26c6d69",
+   "title": "“华龙一号”漳州核电4号机组内穹顶吊装就位",
+   "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5vSm9oZk1sQVNrRXZtYlpQdGsyS01NT0c3T1VuMUZHbEJ3d2F2ZVRYa1RkQ2E3cUpZOVZGM2pWeExEUEJ5UnZJcnBzUHFXV3Jrc21UaVdUSDRNVzBoRFlWeFpXWnR5VU1LTzhxbGV0T1k1Q19hLWhVYQ?oc=5",
+   "source": "搜索·核电氢能",
+   "origin": "新浪财经_金融信息服务商",
+   "published": "2026-11-27T07:54:17+00:00",
+   "category": "新能源与储能",
+   "score": 5.6,
+   "summary": "",
+   "why": "",
+   "terms": [],
+   "watch_hit": [],
+   "coverage": 3,
+   "also": [
+    "Sohu",
+    "中新网福建"
+   ],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [
+    "核电核准与建设"
+   ],
+   "topic_info": [
+    {
+     "name": "核电核准与建设",
+     "prior": 12,
+     "last": "2026-11-27"
+    }
+   ]
+  },
+  {
+   "id": "b8a6d753785c",
+   "title": "世界最高输电铁塔完成首次检修",
+   "url": "https://www.cpnn.com.cn/news/dianli2023/202611/t20261129_1930170.html",
+   "source": "中电新闻·电力",
+   "origin": "中电新闻·电力",
+   "published": "2026-11-29T04:00:00+00:00",
+   "category": "电网与技术",
+   "score": 5.22,
+   "summary": "",
+   "why": "",
+   "terms": [],
+   "watch_hit": [],
+   "coverage": 1,
+   "also": [],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [],
+   "topic_info": []
+  },
+  {
+   "id": "88e5ee8a0fc7",
+   "title": "西岭750千伏输变电工程并网投产",
+   "url": "https://www.cpnn.com.cn/news/hy/202611/t20261129_1930207.html",
+   "source": "中电新闻·行业",
+   "origin": "中电新闻·行业",
+   "published": "2026-11-29T04:00:00+00:00",
+   "category": "电网与技术",
+   "score": 5.22,
+   "summary": "",
+   "why": "",
+   "terms": [
+    {
+     "term": "并网",
+     "explain": "电站接入电网开始送电。全容量并网指全部机组都接入。"
+    }
+   ],
+   "watch_hit": [],
+   "coverage": 1,
+   "also": [],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [],
+   "topic_info": []
+  },
+  {
+   "id": "2c88de8902f5",
+   "title": "山海之约 未来可期 ——第四届“一带一路”能源部长会议侧记",
+   "url": "https://www.cpnn.com.cn/news/hy/202611/t20261129_1930206.html",
+   "source": "中电新闻·行业",
+   "origin": "中电新闻·行业",
+   "published": "2026-11-29T04:00:00+00:00",
+   "category": "综合",
+   "score": 5.22,
+   "summary": "",
+   "why": "",
+   "terms": [],
+   "watch_hit": [],
+   "coverage": 1,
+   "also": [],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [],
+   "topic_info": []
+  }
+ ],
+ "policy": [
+  {
+   "id": "7cbc78120ba3",
+   "date": "2026-11-30",
+   "title": "海尔新能源亮相″一带一路″能源部长会议，智慧能源方案获多国好评",
+   "url": "https://k.sina.com.cn/article_1709712454_65e8244600101quwn.html?from=tech&subch=otech",
+   "origin": "手机新浪网",
+   "policy_type": "正式文件",
+   "deadline": "",
+   "summary": "11月25日至27日，由国家能源局、山东省人民政府联合主办的第四届“一带一路”能源部长会议在青岛举办，2026国际能源技术装备展览会同期举行。国家能源局、山东省人民政府有关领导、80多个国家的能源部长、驻华使节和高级别代表，国际组织负责人及",
+   "in_brief": true,
+   "official": false
+  },
+  {
+   "id": "2b886af59069",
+   "date": "2026-11-30",
+   "title": "四川2027分时电价征求意见：高峰上浮60%，午间多出2小时“低价窗口”",
+   "url": "https://m.sohu.com/a/1107246702_120237?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+   "origin": "Sohu",
+   "policy_type": "征求意见",
+   "deadline": "",
+   "summary": "11月25日，四川省发展改革委就《关于完善我省工商业分时电价机制的通知（征求意见稿）》公开征求意见。文件拟自2027年1月1日起执行，涉及执行范围、峰平谷时段、浮动比例、尖峰电价、充电设施、损益分摊等",
+   "in_brief": false,
+   "official": false
+  },
+  {
+   "id": "5f63490ef9e6",
+   "date": "2026-11-30",
+   "title": "电价规定来了！2027年工商业电价浮动加大，居民用电保持稳定，提前规划省钱",
+   "url": "https://news.qq.com/rain/a/20261128A0599J00",
+   "origin": "腾讯新闻",
+   "policy_type": "正式文件",
+   "deadline": "",
+   "summary": "2026-11-28 08:42 发布于 山东 这两天刷手机，总能刷到同一类视频：标题写着“2027电价大变”，评论区里挤满了提问。 有人问家里电费是不是要涨，有人问开小超市要不要趁现在囤电，还有人直",
+   "in_brief": false,
+   "official": false
+  },
+  {
+   "id": "8adb3569b2b4",
+   "date": "2026-11-30",
+   "title": "湖北出台氢能行动方案！到2030年氢能产业规模力争破千亿",
+   "url": "https://mh2.solarbe.com/news/20261130/50040360.html",
+   "origin": "碳索氢能网",
+   "policy_type": "正式文件",
+   "deadline": "",
+   "summary": "11月26日，湖北省人民政府办公厅发布《湖北省加快氢能产业规模商用可持续发展行动方案（2026—2030年）》。 《方案》明确发展愿景，计划到2030年，力争全省氢能产业总产值突破1000亿元，推广氢",
+   "in_brief": false,
+   "official": false
+  },
+  {
+   "id": "24e6d11a65fc",
+   "date": "2026-11-30",
+   "title": "中国核电(601985):北京市中伦律师事务所关于中国核能电力股份有限公司2026年第三次临时股东会的法律意见书",
+   "url": "https://www.cfi.net.cn/p20261127001217.html",
+   "origin": "中财网",
+   "policy_type": "正式文件",
+   "deadline": "",
+   "summary": "中国核电(601985):北京市中伦律师事务所关于中国核能电力股份有限公司2026年第三次临时股东会的法律意见书- CFi.CN 中财网 中国核电(601985):北京市中伦律师事务所关于中国核能电力",
+   "in_brief": false,
+   "official": false
+  },
+  {
+   "id": "8b42c4df9d08",
+   "date": "2026-11-30",
+   "title": "湖南新版 “两个细则” 落地：为构网型储能惯量支撑明码标价，打开构网储能商业化通道",
+   "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1PTkRKa1JaamRoRF9talVoLWl0UWdZYmV2V3NHMEQ5VHhfNzV5QnBUMU1GTGktOENzQUdRUTF3R1ZUcXpvWHZBM2hTWGNwTzNlbG5pbGFaZFdsdmc2WXk0?oc=5",
+   "origin": "碳索储能网",
+   "policy_type": "正式文件",
+   "deadline": "",
+   "summary": "",
+   "in_brief": false,
+   "official": false
+  }
+ ],
+ "announcements": [
+  {
+   "id": "0e025d3650b1",
+   "code": "603530",
+   "name": "神马电力",
+   "title": "关于越南公司投资建设神马电力越南电网新材料产品数字化工厂建设项目（二期）的公告",
+   "url": "http://static.cninfo.com.cn/finalpage/2026-11-28/1225692501.PDF",
+   "published": "2026-11-27T16:00:00+00:00",
+   "origin": "关键词·电网",
+   "level": "important"
+  }
+ ],
+ "key_numbers": [],
+ "indicators": [
+  {
+   "name": "全国碳市场收盘价",
+   "unit": "元/吨",
+   "source": "全国碳排放权交易市场每日收盘价（新闻报道）",
+   "freq": "day",
+   "date": "2026-11-27",
+   "value": 87.26,
+   "prev": 87.97,
+   "change": -0.71,
+   "change_pct": -0.81,
+   "core": true,
+   "series": [
+    [
+     "2026-10-13",
+     98.25
+    ],
+    [
+     "2026-10-14",
+     98.14
+    ],
+    [
+     "2026-10-15",
+     97.18
+    ],
+    [
+     "2026-10-16",
+     97.56
+    ],
+    [
+     "2026-10-19",
+     97.85
+    ],
+    [
+     "2026-10-21",
+     98.15
+    ],
+    [
+     "2026-10-22",
+     96.66
+    ],
+    [
+     "2026-10-23",
+     95.79
+    ],
+    [
+     "2026-10-26",
+     95.08
+    ],
+    [
+     "2026-10-27",
+     94.92
+    ],
+    [
+     "2026-10-29",
+     95.53
+    ],
+    [
+     "2026-10-30",
+     95.08
+    ],
+    [
+     "2026-11-02",
+     95.32
+    ],
+    [
+     "2026-11-05",
+     94.7
+    ],
+    [
+     "2026-11-06",
+     94.4
+    ],
+    [
+     "2026-11-09",
+     93.36
+    ],
+    [
+     "2026-11-10",
+     91.93
+    ],
+    [
+     "2026-11-12",
+     92.41
+    ],
+    [
+     "2026-11-13",
+     93.55
+    ],
+    [
+     "2026-11-16",
+     92.67
+    ],
+    [
+     "2026-11-17",
+     92.04
+    ],
+    [
+     "2026-11-18",
+     91.31
+    ],
+    [
+     "2026-11-19",
+     91.13
+    ],
+    [
+     "2026-11-23",
+     90.15
+    ],
+    [
+     "2026-11-24",
+     89.91
+    ],
+    [
+     "2026-11-25",
+     88.93
+    ],
+    [
+     "2026-11-26",
+     87.97
+    ],
+    [
+     "2026-11-27",
+     87.26
+    ]
+   ]
+  },
+  {
+   "name": "布伦特原油",
+   "unit": "美元/桶",
+   "source": "新浪财经 国际期货连续合约",
+   "freq": "day",
+   "date": "2026-11-30",
+   "value": 91.785,
+   "prev": 90.697,
+   "change": 1.088,
+   "change_pct": 1.2,
+   "core": true,
+   "series": [
+    [
+     "2026-11-12",
+     94.139
+    ],
+    [
+     "2026-11-13",
+     96.215
+    ],
+    [
+     "2026-11-14",
+     96.366
+    ],
+    [
+     "2026-11-16",
+     96.467
+    ],
+    [
+     "2026-11-17",
+     92.092
+    ],
+    [
+     "2026-11-18",
+     92.523
+    ],
+    [
+     "2026-11-19",
+     91.838
+    ],
+    [
+     "2026-11-20",
+     92.601
+    ],
+    [
+     "2026-11-21",
+     92.628
+    ],
+    [
+     "2026-11-23",
+     92.204
+    ],
+    [
+     "2026-11-24",
+     86.298
+    ],
+    [
+     "2026-11-25",
+     87.446
+    ],
+    [
+     "2026-11-26",
+     91.114
+    ],
+    [
+     "2026-11-27",
+     92.339
+    ],
+    [
+     "2026-11-28",
+     90.697
+    ],
+    [
+     "2026-11-30",
+     91.785
+    ]
+   ]
+  },
+  {
+   "name": "全社会用电量累计同比",
+   "unit": "%",
+   "source": "国家能源局月度发布（新闻报道）",
+   "freq": "month",
+   "date": "2026-10",
+   "value": 3.7,
+   "prev": 3.9,
+   "change": -0.2,
+   "change_pct": null,
+   "core": true,
+   "series": [
+    [
+     "2026-09",
+     3.9
+    ],
+    [
+     "2026-10",
+     3.7
+    ]
+   ]
+  },
+  {
+   "name": "美国天然气",
+   "unit": "美元/百万英热",
+   "source": "新浪财经 国际期货连续合约",
+   "freq": "day",
+   "date": "2026-11-30",
+   "value": 3.45,
+   "prev": 3.482,
+   "change": -0.032,
+   "change_pct": -0.92,
+   "core": true,
+   "series": [
+    [
+     "2026-11-12",
+     3.667
+    ],
+    [
+     "2026-11-13",
+     3.701
+    ],
+    [
+     "2026-11-14",
+     3.616
+    ],
+    [
+     "2026-11-16",
+     3.514
+    ],
+    [
+     "2026-11-17",
+     3.498
+    ],
+    [
+     "2026-11-18",
+     3.55
+    ],
+    [
+     "2026-11-19",
+     3.777
+    ],
+    [
+     "2026-11-20",
+     3.672
+    ],
+    [
+     "2026-11-21",
+     3.791
+    ],
+    [
+     "2026-11-23",
+     3.617
+    ],
+    [
+     "2026-11-24",
+     3.545
+    ],
+    [
+     "2026-11-25",
+     3.716
+    ],
+    [
+     "2026-11-26",
+     3.681
+    ],
+    [
+     "2026-11-27",
+     3.606
+    ],
+    [
+     "2026-11-28",
+     3.482
+    ],
+    [
+     "2026-11-30",
+     3.45
+    ]
+   ]
+  }
+ ],
+ "source_stats": {
+  "能源局·通知": 1,
+  "能源局·公告": 2,
+  "能源局·最新文件": 3,
+  "能源局·解读": 4,
+  "能源局·项目核准": 0,
+  "能源局·工作动态": 15,
+  "能源局·能源要闻": 5,
+  "国家发改委·新闻发布": 0,
+  "国家发改委·政策通知": 0,
+  "生态环境部": 0,
+  "中国能源新闻网": 49,
+  "中电新闻·头条": 3,
+  "中电新闻·电力": 2,
+  "中电新闻·新能源": 1,
+  "中电新闻·企业": 0,
+  "中电新闻·地方": 0,
+  "中电新闻·行业": 7,
+  "中电新闻·能源监管": 0,
+  "中电新闻·国际": 0,
+  "搜索·电力政策": 35,
+  "搜索·电价": 25,
+  "搜索·电力市场": 26,
+  "搜索·储能": 85,
+  "搜索·新能源": 18,
+  "搜索·电网": 25,
+  "搜索·发电集团": 45,
+  "搜索·核电氢能": 90,
+  "搜索·虚拟电厂": 27,
+  "搜索·北极星电力网": 1,
+  "Global·Power": 39,
+  "Utility Dive": 10,
+  "政策·广东": 3,
+  "政策·山东": 6,
+  "政策·江苏": 4,
+  "政策·浙江": 2,
+  "政策·内蒙古": 1
+ },
+ "source_raw": {
+  "能源局·项目核准": 15,
+  "能源局·工作动态": 15,
+  "能源局·通知": 15,
+  "能源局·最新文件": 15,
+  "能源局·公告": 15,
+  "能源局·解读": 15,
+  "国家发改委·新闻发布": 25,
+  "国家发改委·政策通知": 55,
+  "能源局·能源要闻": 15,
+  "生态环境部": 6,
+  "中国能源新闻网": 143,
+  "中电新闻·头条": 14,
+  "中电新闻·电力": 15,
+  "中电新闻·能源监管": 15,
+  "中电新闻·新能源": 15,
+  "中电新闻·国际": 15,
+  "中电新闻·企业": 15,
+  "中电新闻·地方": 15,
+  "Utility Dive": 10,
+  "中电新闻·行业": 15
+ },
+ "source_alerts": [],
+ "notes": [],
+ "article_stats": {
+  "decoded": 43,
+  "decode_failed": 0,
+  "text": 47
+ },
+ "site_url": "https://zyrrr-thu.github.io/power-brief/",
+ "usage": {},
+ "schema": 1
+}

@@ -357,5 +357,21 @@
   "tokens": 0,
   "notes": [],
   "push": "pushplus:失败"
+ },
+ {
+  "time": "2026-11-30T03:45:44+00:00",
+  "version": "2.2.1",
+  "runner": "github",
+  "trigger": "schedule",
+  "run_id": "46349016220",
+  "run_url": "https://github.com/zyrrr-THU/power-brief/actions/runs/46349016220",
+  "date": "2026-11-30",
+  "ok": true,
+  "items": 20,
+  "mode": "rule",
+  "provider": "",
+  "tokens": 0,
+  "notes": [],
+  "push": "pushplus:失败"
  }
 ]
