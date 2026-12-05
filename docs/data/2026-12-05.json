@@ -1,0 +1,1581 @@
+{
+ "version": "2.2.1",
+ "date": "2026-12-05",
+ "mode": "rule",
+ "provider": null,
+ "highlights": [
+  "APEC会议实现全场景100%绿电供应",
+  "前10月电力市场交易电量同比增长18.3%",
+  "“波澜不惊”凸显能源安全底气"
+ ],
+ "concept": {
+  "term": "零碳园区",
+  "explain": "园区内通过绿电、储能、节能等手段实现碳排放与吸收基本抵消的示范区。"
+ },
+ "stocks": [
+  {
+   "code": "sh600900",
+   "name": "长江电力",
+   "group": "水电",
+   "price": 31.15,
+   "pct": 0.48,
+   "trend5": [
+    31.03,
+    31.26,
+    30.94,
+    31.0,
+    31.15
+   ],
+   "week_pct": -0.22,
+   "alert": false,
+   "market": "A股",
+   "time": "20261204161454",
+   "news": [],
+   "anns": []
+  },
+  {
+   "code": "sh600011",
+   "name": "华能国际",
+   "group": "火电",
+   "price": 7.65,
+   "pct": -0.13,
+   "trend5": [
+    7.5,
+    7.64,
+    7.66,
+    7.66,
+    7.65
+   ],
+   "week_pct": -1.42,
+   "alert": false,
+   "market": "A股",
+   "time": "20261204161457",
+   "news": [],
+   "anns": []
+  },
+  {
+   "code": "sh600795",
+   "name": "国电电力",
+   "group": "火电",
+   "price": 5.47,
+   "pct": 0.74,
+   "trend5": [
+    5.34,
+    5.46,
+    5.42,
+    5.43,
+    5.47
+   ],
+   "week_pct": 1.48,
+   "alert": false,
+   "market": "A股",
+   "time": "20261204161440",
+   "news": [],
+   "anns": []
+  },
+  {
+   "code": "sh600027",
+   "name": "华电国际",
+   "group": "火电",
+   "price": 5.08,
+   "pct": -0.97,
+   "trend5": [
+    5.05,
+    5.11,
+    5.12,
+    5.13,
+    5.08
+   ],
+   "week_pct": -1.36,
+   "alert": false,
+   "market": "A股",
+   "time": "20261204161435",
+   "news": [],
+   "anns": []
+  },
+  {
+   "code": "sh601991",
+   "name": "大唐发电",
+   "group": "火电",
+   "price": 4.37,
+   "pct": -2.89,
+   "trend5": [
+    4.53,
+    4.52,
+    4.5,
+    4.5,
+    4.37
+   ],
+   "week_pct": -2.46,
+   "alert": false,
+   "market": "A股",
+   "time": "20261204161457",
+   "news": [],
+   "anns": []
+  },
+  {
+   "code": "sh601985",
+   "name": "中国核电",
+   "group": "核电",
+   "price": 9.8,
+   "pct": 0.1,
+   "trend5": [
+    9.69,
+    9.81,
+    9.79,
+    9.79,
+    9.8
+   ],
+   "week_pct": -0.81,
+   "alert": false,
+   "market": "A股",
+   "time": "20261204161457",
+   "news": [],
+   "anns": []
+  },
+  {
+   "code": "sz003816",
+   "name": "中国广核",
+   "group": "核电",
+   "price": 4.71,
+   "pct": 0.43,
+   "trend5": [
+    4.65,
+    4.76,
+    4.64,
+    4.69,
+    4.71
+   ],
+   "week_pct": 2.39,
+   "alert": false,
+   "market": "A股",
+   "time": "20261204161418",
+   "news": [],
+   "anns": []
+  },
+  {
+   "code": "sh600905",
+   "name": "三峡能源",
+   "group": "新能源",
+   "price": 3.08,
+   "pct": -0.96,
+   "trend5": [
+    3.15,
+    3.15,
+    3.09,
+    3.11,
+    3.08
+   ],
+   "week_pct": -2.22,
+   "alert": false,
+   "market": "A股",
+   "time": "20261204161446",
+   "news": [],
+   "anns": []
+  },
+  {
+   "code": "sh601012",
+   "name": "隆基绿能",
+   "group": "新能源",
+   "price": 10.76,
+   "pct": -1.37,
+   "trend5": [
+    10.99,
+    10.98,
+    10.93,
+    10.91,
+    10.76
+   ],
+   "week_pct": -1.91,
+   "alert": false,
+   "market": "A股",
+   "time": "20261204161500",
+   "news": [],
+   "anns": []
+  },
+  {
+   "code": "sz300274",
+   "name": "阳光电源",
+   "group": "储能/逆变器",
+   "price": 69.5,
+   "pct": -5.3,
+   "trend5": [
+    77.77,
+    75.01,
+    74.27,
+    73.39,
+    69.5
+   ],
+   "week_pct": -10.04,
+   "alert": true,
+   "market": "A股",
+   "time": "20261204161457",
+   "news": [],
+   "anns": []
+  },
+  {
+   "code": "sz300750",
+   "name": "宁德时代",
+   "group": "储能/电池",
+   "price": 205.02,
+   "pct": -3.13,
+   "trend5": [
+    218.8,
+    220.0,
+    212.8,
+    211.65,
+    205.02
+   ],
+   "week_pct": -5.03,
+   "alert": false,
+   "market": "A股",
+   "time": "20261204161418",
+   "news": [],
+   "anns": []
+  },
+  {
+   "code": "sh600406",
+   "name": "国电南瑞",
+   "group": "电网设备",
+   "price": 24.62,
+   "pct": 0.61,
+   "trend5": [
+    24.47,
+    24.4,
+    24.26,
+    24.47,
+    24.62
+   ],
+   "week_pct": -0.77,
+   "alert": false,
+   "market": "A股",
+   "time": "20261204161443",
+   "news": [],
+   "anns": [
+    "00880f10e59d"
+   ]
+  },
+  {
+   "code": "hk00836",
+   "name": "华润电力",
+   "group": "港股",
+   "price": 19.71,
+   "pct": -1.15,
+   "trend5": [
+    19.63,
+    20.14,
+    20.18,
+    19.94,
+    19.71
+   ],
+   "week_pct": 0.25,
+   "alert": false,
+   "market": "港股",
+   "time": "2026/12/04 16:08:18",
+   "news": [],
+   "anns": [
+    "cb3ac3ca0774",
+    "a38d5e520b93"
+   ]
+  },
+  {
+   "code": "hk01816",
+   "name": "中广核电力",
+   "group": "港股",
+   "price": 3.355,
+   "pct": -0.74,
+   "trend5": [
+    3.39,
+    3.465,
+    3.41,
+    3.38,
+    3.355
+   ],
+   "week_pct": 2.13,
+   "alert": false,
+   "market": "港股",
+   "time": "2026/12/04 16:08:18",
+   "news": [],
+   "anns": []
+  },
+  {
+   "code": "hk00916",
+   "name": "龙源电力",
+   "group": "港股",
+   "price": 5.17,
+   "pct": -2.36,
+   "trend5": [
+    5.315,
+    5.315,
+    5.28,
+    5.295,
+    5.17
+   ],
+   "week_pct": -3.36,
+   "alert": false,
+   "market": "港股",
+   "time": "2026/12/04 16:08:18",
+   "news": [],
+   "anns": []
+  }
+ ],
+ "items": [
+  {
+   "id": "a372e0320ca4",
+   "title": "APEC会议实现全场景100%绿电供应",
+   "url": "https://www.nea.gov.cn/20261204/308d5620d3ab417fb5ccc6e95b9fda45/c.html",
+   "source": "能源局·能源要闻",
+   "origin": "能源局·能源要闻",
+   "published": "2026-12-04T09:37:42+00:00",
+   "category": "市场与电价",
+   "score": 10.18,
+   "summary": "\"如今，在深圳，绿电已不只是服务国际盛会、大型企业、重点项目，绿色电力消费已经普及到企业、校园、医院、城市公园乃至市民，实实在在走进城市的每个角落、走进普通老百姓的日常生活。\"",
+   "why": "",
+   "terms": [
+    {
+     "term": "绿电",
+     "explain": "风电、光伏等可再生能源发的电，在绿电交易中购买时附带环境属性证明。"
+    }
+   ],
+   "watch_hit": [],
+   "coverage": 1,
+   "also": [],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [
+    "绿证绿电"
+   ],
+   "topic_info": [
+    {
+     "name": "绿证绿电",
+     "prior": 43,
+     "last": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "d773f3be2717",
+   "title": "前10月电力市场交易电量同比增长18.3%",
+   "url": "https://www.nea.gov.cn/20261204/ae095bd685394c4584ba2206f24eafa3/c.html",
+   "source": "能源局·能源要闻",
+   "origin": "能源局·能源要闻",
+   "published": "2026-12-04T09:38:36+00:00",
+   "category": "市场与电价",
+   "score": 10.18,
+   "summary": "记者从国家能源局获悉：今年前10月，全国各电力交易机构累计完成交易电量64971亿千瓦时，同比增长18.3%。 10月，全国各电力交易机构完成交易电量6435亿千瓦时，同比增长14.1%。从交易品种看，中长期交易电量5631亿千瓦时，现货交",
+   "why": "",
+   "terms": [
+    {
+     "term": "中长期交易",
+     "explain": "发电企业和用户提前（按年、月、周）签好电量和价格的合同，用来锁定大部分电量的价格，减少现货波动风险。"
+    }
+   ],
+   "watch_hit": [],
+   "coverage": 1,
+   "also": [],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [],
+   "topic_info": []
+  },
+  {
+   "id": "f1de7bc42be8",
+   "title": "“波澜不惊”凸显能源安全底气",
+   "url": "https://www.nea.gov.cn/20261204/a8e22c06841c4affaa226638bc511f3d/c.html",
+   "source": "能源局·能源要闻",
+   "origin": "能源局·能源要闻",
+   "published": "2026-12-04T09:37:20+00:00",
+   "category": "综合",
+   "score": 8.88,
+   "summary": "自今年2月底中东地缘冲突升级、霍尔木兹海峡航运受阻以来，国际能源供应链遭遇巨大冲击。全球超四分之一海运原油、约两成液化天然气的流通受阻，国际油价单日振幅一度超过40%。在此背景下，我国油气市场愈显“波澜不惊”，供应持续稳定，价格温和可控，有",
+   "why": "",
+   "terms": [],
+   "watch_hit": [],
+   "coverage": 2,
+   "also": [
+    "中国能源新闻网"
+   ],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [],
+   "topic_info": []
+  },
+  {
+   "id": "fe7f9e7bb760",
+   "title": "湖南2027年机制电价竞价结果：风电0.348元/度，光伏0.23元/度、下降39%",
+   "url": "https://m.sohu.com/a/1110275630_703050?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+   "source": "搜索·电价",
+   "origin": "Sohu",
+   "published": "2026-12-04T04:47:21+00:00",
+   "category": "市场与电价",
+   "score": 8.18,
+   "summary": "12月4日，国网新能源云公示湖南2027年机制电价竞价结果。 为 2025 年 6 月 1 日至 2027 年 12 月 31 日期间全容量投产且未纳入过机制电价的风电、光伏项目。大型工商业分布式光伏 、新能源就近消纳项目 不纳入本次竞价主",
+   "why": "",
+   "terms": [
+    {
+     "term": "分布式光伏",
+     "explain": "装在屋顶、园区等用户附近的小型光伏，自发自用、余电上网，与大型地面电站相对。"
+    },
+    {
+     "term": "机制电价",
+     "explain": "新能源全面入市后，政府通过竞价确定的一个“保底参考价”，市场价低于它时补差、高于它时退还，稳定新能源项目收益预期。"
+    }
+   ],
+   "watch_hit": [],
+   "coverage": 3,
+   "also": [
+    "我的钢铁",
+    "新浪网"
+   ],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [
+    "机制电价竞价"
+   ],
+   "topic_info": [
+    {
+     "name": "机制电价竞价",
+     "prior": 18,
+     "last": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "59e14896b32f",
+   "title": "北京电力交易中心：1-11月省间市场化交易电量达12843亿千瓦时",
+   "url": "https://news.mysteel.com/a/26120416/DBA477066C32548F.html",
+   "source": "政策·广东",
+   "origin": "我的钢铁",
+   "published": "2026-12-04T08:28:00+00:00",
+   "category": "政策法规",
+   "score": 8.08,
+   "summary": "11月，省间市场化交易电量1065亿千瓦时，同比增长1.1％。 1～11月，省间市场化交易电量累计12843亿千瓦时，同比增长9.1％。 11月，特高压直流交易电量585亿千瓦时，同比增长14.5％。 1～11月，特高压直流交易电量6821",
+   "why": "",
+   "terms": [
+    {
+     "term": "电力交易中心",
+     "explain": "组织电力市场交易的机构，有北京、广州两个国家级中心和各省交易中心。"
+    },
+    {
+     "term": "特高压",
+     "explain": "1000千伏交流或±800千伏及以上直流输电，能把西部的电以较低损耗送到上千公里外的东部负荷中心。"
+    }
+   ],
+   "watch_hit": [],
+   "coverage": 1,
+   "also": [],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [
+    "特高压与电网投资"
+   ],
+   "topic_info": [
+    {
+     "name": "特高压与电网投资",
+     "prior": 4,
+     "last": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": "8ae98bdf27be",
+   "title": "《北京市绿色低碳产业发展实施方案（2026—2030年）》发布",
+   "url": "https://www.cpnn.com.cn/news/dfny/202612/t20261204_1931347.html",
+   "source": "中电新闻·地方",
+   "origin": "中电新闻·地方",
+   "published": "2026-12-04T04:00:00+00:00",
+   "category": "政策法规",
+   "score": 7.71,
+   "summary": "来源： 中国能源新闻网 时间： 2026-12-04 18:22 《北京市绿色低碳产业发展实施方案（ 2026—2030年）》 发布 北京将新培育风光发电、新型储能两个千亿级 集群 中国能源新闻网 讯（记者 邱燕超） 12月2日，北京市经济",
+   "why": "",
+   "terms": [
+    {
+     "term": "新型储能",
+     "explain": "除抽水蓄能外的储能，主要是锂电池储能，还有压缩空气、液流电池、钠离子电池等。"
+    }
+   ],
+   "watch_hit": [],
+   "coverage": 1,
+   "also": [],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "正式文件",
+   "deadline": null,
+   "topics": [
+    "新型储能政策与项目"
+   ],
+   "topic_info": [
+    {
+     "name": "新型储能政策与项目",
+     "prior": 47,
+     "last": "2026-12-01"
+    }
+   ]
+  },
+  {
+   "id": "4b3bc91a1f86",
+   "title": "浙江能源建设者扎根戈壁 助力塞上绿电点亮万家灯火",
+   "url": "http://www.cnenergynews.cn/article/4UHuiakXej8",
+   "source": "中国能源新闻网",
+   "origin": "中国能源新闻网",
+   "published": null,
+   "category": "市场与电价",
+   "score": 7.7,
+   "summary": "",
+   "why": "",
+   "terms": [
+    {
+     "term": "绿电",
+     "explain": "风电、光伏等可再生能源发的电，在绿电交易中购买时附带环境属性证明。"
+    }
+   ],
+   "watch_hit": [],
+   "coverage": 1,
+   "also": [],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [
+    "绿证绿电"
+   ],
+   "topic_info": [
+    {
+     "name": "绿证绿电",
+     "prior": 43,
+     "last": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "f904035f82dc",
+   "title": "氢能与燃料电池2027年度策略：算力缺电、政策共振，产业步入兑现期 | 投研报告",
+   "url": "http://www.cnenergynews.cn/article/4UHF5RRGzHl",
+   "source": "中国能源新闻网",
+   "origin": "中国能源新闻网",
+   "published": null,
+   "category": "政策法规",
+   "score": 7.7,
+   "summary": "",
+   "why": "",
+   "terms": [
+    {
+     "term": "氢能",
+     "explain": "用电解水等方式制取的氢气，可作为储能介质和工业燃料，绿电制的氢称为“绿氢”。"
+    }
+   ],
+   "watch_hit": [],
+   "coverage": 1,
+   "also": [],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [
+    "算电协同"
+   ],
+   "topic_info": [
+    {
+     "name": "算电协同",
+     "prior": 16,
+     "last": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "a7effb4eb3f4",
+   "title": "海尔新能源AI能源机器人落地青岛锦绣前程，助力玻璃深加工企业提升绿电消纳水平",
+   "url": "http://www.cnenergynews.cn/article/4UIAW6PBh0F",
+   "source": "中国能源新闻网",
+   "origin": "中国能源新闻网",
+   "published": null,
+   "category": "市场与电价",
+   "score": 7.7,
+   "summary": "",
+   "why": "",
+   "terms": [
+    {
+     "term": "绿电",
+     "explain": "风电、光伏等可再生能源发的电，在绿电交易中购买时附带环境属性证明。"
+    }
+   ],
+   "watch_hit": [],
+   "coverage": 1,
+   "also": [],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [
+    "绿证绿电"
+   ],
+   "topic_info": [
+    {
+     "name": "绿证绿电",
+     "prior": 43,
+     "last": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "fcca24921623",
+   "title": "抢滩具身智能“心脏”：欣旺达机器人电池首秀，以“系统级”方案重塑行业标准",
+   "url": "http://www.cnenergynews.cn/article/4UHvxIyvxJZ",
+   "source": "中国能源新闻网",
+   "origin": "中国能源新闻网",
+   "published": null,
+   "category": "政策法规",
+   "score": 7.7,
+   "summary": "",
+   "why": "",
+   "terms": [],
+   "watch_hit": [],
+   "coverage": 1,
+   "also": [],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [],
+   "topic_info": []
+  },
+  {
+   "id": "3c49c7f75d1e",
+   "title": "泰氢晨亮相2026佛山氢能展，“绿电+绿氢”一体化方案引关注",
+   "url": "http://www.cnenergynews.cn/article/4UHtyQQ2nKT",
+   "source": "中国能源新闻网",
+   "origin": "中国能源新闻网",
+   "published": null,
+   "category": "政策法规",
+   "score": 7.7,
+   "summary": "",
+   "why": "",
+   "terms": [
+    {
+     "term": "绿电",
+     "explain": "风电、光伏等可再生能源发的电，在绿电交易中购买时附带环境属性证明。"
+    },
+    {
+     "term": "氢能",
+     "explain": "用电解水等方式制取的氢气，可作为储能介质和工业燃料，绿电制的氢称为“绿氢”。"
+    }
+   ],
+   "watch_hit": [],
+   "coverage": 1,
+   "also": [],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [
+    "绿证绿电"
+   ],
+   "topic_info": [
+    {
+     "name": "绿证绿电",
+     "prior": 43,
+     "last": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "fbb8ee5e31d1",
+   "title": "3连板大唐电信：目前公司抗量子密码芯片相关研发处于预研阶段",
+   "url": "https://wap.eastmoney.com/a/202612043947812163.html",
+   "source": "搜索·发电集团",
+   "origin": "东方财富网",
+   "published": "2026-12-04T11:05:18+00:00",
+   "category": "企业动态",
+   "score": 7.4,
+   "summary": "大唐电信 (600198.SH)发布 风险提示 公告，公司注意到近期市场对抗量子密码概念的关注，目前公司抗量子密码芯片相关研发处于预研阶段，尚未实现产品化。敬请广大投资者理性投资，注意投资风险。",
+   "why": "",
+   "terms": [],
+   "watch_hit": [],
+   "coverage": 4,
+   "also": [
+    "www.36kr.com",
+    "同花顺",
+    "证券之星"
+   ],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [],
+   "topic_info": []
+  },
+  {
+   "id": "b92d14727095",
+   "title": "国家电投内蒙古公司多措并举 全力做好迎峰度冬能源保供",
+   "url": "http://www.cnenergynews.cn/article/4UIAc3Szsm1",
+   "source": "中国能源新闻网",
+   "origin": "中国能源新闻网",
+   "published": null,
+   "category": "企业动态",
+   "score": 6.7,
+   "summary": "",
+   "why": "",
+   "terms": [],
+   "watch_hit": [
+    "国家电投"
+   ],
+   "coverage": 1,
+   "also": [],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [
+    "电力供需与用电量"
+   ],
+   "topic_info": [
+    {
+     "name": "电力供需与用电量",
+     "prior": 18,
+     "last": "2026-12-03"
+    }
+   ]
+  },
+  {
+   "id": "b18efc2f9376",
+   "title": "500MW！华能阳江三山岛二海上风电场项目用海获批",
+   "url": "https://www.seetao.com/details/285097.html",
+   "source": "搜索·发电集团",
+   "origin": "见道网",
+   "published": "2026-12-05T01:58:00+00:00",
+   "category": "新能源与储能",
+   "score": 6.54,
+   "summary": "近日，广东省自然资源厅发布 2026 年第 37 期项目用海批复公告，华能阳江三山岛二海上风电场项目正式取得用海批复，标志着这座 500MW 级海上风电项目迈入实质推进阶段。 该项目由华能（阳江）清洁能源有限责任公司开发，场址坐落于阳江海陵",
+   "why": "",
+   "terms": [
+    {
+     "term": "海上风电",
+     "explain": "建在海上的风电场，风资源好、靠近东部负荷中心，但建设和运维成本更高。"
+    }
+   ],
+   "watch_hit": [
+    "华能"
+   ],
+   "coverage": 1,
+   "also": [],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [],
+   "topic_info": []
+  },
+  {
+   "id": "0b1acec70555",
+   "title": "中国正致力于将废旧光伏板“变废为宝”",
+   "url": "http://www.cnenergynews.cn/article/4UI3DndzdAM",
+   "source": "中国能源新闻网",
+   "origin": "中国能源新闻网",
+   "published": null,
+   "category": "新能源与储能",
+   "score": 6.4,
+   "summary": "",
+   "why": "",
+   "terms": [],
+   "watch_hit": [],
+   "coverage": 2,
+   "also": [
+    "中国科技网"
+   ],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [],
+   "topic_info": []
+  },
+  {
+   "id": "ec23f3ae823c",
+   "title": "尹绪龙：光伏将成为高质量发展的通用能源底座",
+   "url": "http://www.cnenergynews.cn/article/4UHwdvTW5ju",
+   "source": "中国能源新闻网",
+   "origin": "中国能源新闻网",
+   "published": null,
+   "category": "新能源与储能",
+   "score": 6.4,
+   "summary": "",
+   "why": "",
+   "terms": [],
+   "watch_hit": [],
+   "coverage": 2,
+   "also": [
+    "Sohu"
+   ],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [],
+   "topic_info": []
+  },
+  {
+   "id": "13c89b85cb4c",
+   "title": "展曙光：破解深层堵点，赋能增量配电网发展",
+   "url": "http://www.cnenergynews.cn/article/4UHwZ9j4Euf",
+   "source": "中国能源新闻网",
+   "origin": "中国能源新闻网",
+   "published": null,
+   "category": "电网与技术",
+   "score": 6.4,
+   "summary": "",
+   "why": "",
+   "terms": [
+    {
+     "term": "配电网",
+     "explain": "从变电站把电送到工厂、小区、家庭的“毛细血管”电网，分布式光伏和充电桩主要接在这里。"
+    }
+   ],
+   "watch_hit": [],
+   "coverage": 2,
+   "also": [
+    "新浪网"
+   ],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [],
+   "topic_info": []
+  },
+  {
+   "id": "55c309717295",
+   "title": "美硕科技：公司产品目前暂未应用于虚拟电厂领域_公司新闻",
+   "url": "http://stock.stockstar.com/RB2026120400022180.shtml",
+   "source": "搜索·虚拟电厂",
+   "origin": "证券之星",
+   "published": "2026-12-04T07:30:35+00:00",
+   "category": "电网与技术",
+   "score": 6.2,
+   "summary": "证券之星消息，美硕科技(301295)12月04日在投资者关系平台上答复投资者关心的问题。 投资者： 董秘您好，请问公司有没有能用于虚拟电厂领域的产品？ 美硕科技董秘： 尊敬的投资者，您好！公司产品目前暂未应用于虚拟电厂领域。公司的主营业务",
+   "why": "",
+   "terms": [
+    {
+     "term": "虚拟电厂",
+     "explain": "用软件把分散的充电桩、空调、储能、小电站等聚合起来，像一座电厂一样统一参与调度和市场交易。"
+    }
+   ],
+   "watch_hit": [
+    "虚拟电厂"
+   ],
+   "coverage": 2,
+   "also": [
+    "https://m.capwhale.com/"
+   ],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [
+    "虚拟电厂与需求响应"
+   ],
+   "topic_info": [
+    {
+     "name": "虚拟电厂与需求响应",
+     "prior": 65,
+     "last": "2026-12-04"
+    }
+   ]
+  },
+  {
+   "id": "235f1e11e72a",
+   "title": "AI算力用电激增 国家新规重塑虚拟电厂商业估值",
+   "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE81UW5WZ0E2LVBlbkpFYjE5UHB4LTNaVlJQRVloVFdaYmt0eHVSbjRkSkxid1dsaWJPalhqVWkzdl9rY3RXaTZfY3FuX2lTQWMwN1h6TU1DaV9LcTlCU3VmNEI4VFo?oc=5",
+   "source": "搜索·虚拟电厂",
+   "origin": "Dosya Haber",
+   "published": "2026-12-04T17:49:59+00:00",
+   "category": "电网与技术",
+   "score": 5.86,
+   "summary": "",
+   "why": "",
+   "terms": [
+    {
+     "term": "虚拟电厂",
+     "explain": "用软件把分散的充电桩、空调、储能、小电站等聚合起来，像一座电厂一样统一参与调度和市场交易。"
+    }
+   ],
+   "watch_hit": [
+    "虚拟电厂"
+   ],
+   "coverage": 1,
+   "also": [],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [
+    "虚拟电厂与需求响应",
+    "算电协同"
+   ],
+   "topic_info": [
+    {
+     "name": "虚拟电厂与需求响应",
+     "prior": 65,
+     "last": "2026-12-04"
+    },
+    {
+     "name": "算电协同",
+     "prior": 16,
+     "last": "2026-12-02"
+    }
+   ]
+  },
+  {
+   "id": "7a3d0300bbd4",
+   "title": "我国牵头制定！核电安全仪控领域又一国际标准正式发布",
+   "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE96TVh3elh6cG5zUnpRWEF0ZDZKZ3FLQnNoUG9nWHl3bWs1enVER1h0bm1ldFhsS01fWWNQOENlcFFaUktNNHNRNUVUUQ?oc=5",
+   "source": "搜索·核电氢能",
+   "origin": "新浪网",
+   "published": "2026-12-04T06:30:28+00:00",
+   "category": "新能源与储能",
+   "score": 5.82,
+   "summary": "",
+   "why": "",
+   "terms": [],
+   "watch_hit": [],
+   "coverage": 3,
+   "also": [
+    "www.itsdw.cn",
+    "中国新闻网"
+   ],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [
+    "核电核准与建设"
+   ],
+   "topic_info": [
+    {
+     "name": "核电核准与建设",
+     "prior": 21,
+     "last": "2026-12-04"
+    }
+   ]
+  }
+ ],
+ "policy": [
+  {
+   "id": "8ae98bdf27be",
+   "date": "2026-12-05",
+   "title": "《北京市绿色低碳产业发展实施方案（2026—2030年）》发布",
+   "url": "https://www.cpnn.com.cn/news/dfny/202612/t20261204_1931347.html",
+   "origin": "中电新闻·地方",
+   "policy_type": "正式文件",
+   "deadline": "",
+   "summary": "来源： 中国能源新闻网 时间： 2026-12-04 18:22 《北京市绿色低碳产业发展实施方案（ 2026—2030年）》 发布 北京将新培育风光发电、新型储能两个千亿级 集群 中国能源新闻网 讯（记者 邱燕超） 12月2日，北京市经济",
+   "in_brief": true,
+   "official": false
+  },
+  {
+   "id": "65647b2090cd",
+   "date": "2026-12-05",
+   "title": "刚挂网即中止！宁夏盐池1GW/2GWh储能EPC招标暂停，含半固态电池规划",
+   "url": "https://mcn.solarbe.com/news/20261205/50040737.html",
+   "origin": "碳索储能网",
+   "policy_type": "正式文件",
+   "deadline": "",
+   "summary": "12月4日，绿为（盐池县）储能技术有限公司1GW/2GWh储能项目EPC总承包发布中止公告。 招标公告于12月2日才正式对外公示，根据原招标公告，项目落地于宁夏吴忠市盐池县高沙窝镇施记圈村，规划新建1",
+   "in_brief": false,
+   "official": false
+  },
+  {
+   "id": "752f5e8bbb92",
+   "date": "2026-12-05",
+   "title": "华电辽能(600396):华电辽宁能源发展股份有限公司董事会授权管理办法（2026年12月）",
+   "url": "https://www.cfi.net.cn/p20261204002978.html",
+   "origin": "中财网",
+   "policy_type": "正式文件",
+   "deadline": "",
+   "summary": "华电辽能(600396):华电辽宁能源发展股份有限公司董事会授权管理办法（2026年12月）- CFi.CN 中财网 华电辽能(600396):华电辽宁能源发展股份有限公司董事会授权管理办法（2026",
+   "in_brief": false,
+   "official": false
+  },
+  {
+   "id": "157480727f05",
+   "date": "2026-12-05",
+   "title": "黔源电力(002039):贵州黔源电力股份有限公司2026年第三次临时股东会法律意见书",
+   "url": "https://www.cfi.net.cn/p20261204001781.html",
+   "origin": "中财网",
+   "policy_type": "正式文件",
+   "deadline": "",
+   "summary": "黔源电力(002039):贵州黔源电力股份有限公司2026年第三次临时股东会法律意见书- CFi.CN 中财网 黔源电力(002039):贵州黔源电力股份有限公司2026年第三次临时股东会法律意见书 ",
+   "in_brief": false,
+   "official": false
+  },
+  {
+   "id": "365bc4fc7ac6",
+   "date": "2026-12-05",
+   "title": "2026年工厂省电费储能方案选哪家？峰谷价差收窄了，账得换个算法",
+   "url": "https://mcn.solarbe.com/news/20261204/50040734.html",
+   "origin": "碳索储能网",
+   "policy_type": "正式文件",
+   "deadline": "",
+   "summary": "2026年开年，据公开信息，浙江、广东多地工商业峰谷价差继续收窄，部分时段价差比2025年缩水近两成。靠单纯“低充高放”吃价差的老账本，越来越算不过来。有工厂业主在饭桌上直说：储能还得装，但不能只盯着",
+   "in_brief": false,
+   "official": false
+  },
+  {
+   "id": "57b2fc92fa39",
+   "date": "2026-12-05",
+   "title": "价格上限只降不升，60%电量成新基准线！2027年26省机制电价竞价细则释放三个信号",
+   "url": "https://m.sohu.com/a/1110438160_122014422?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+   "origin": "Sohu",
+   "policy_type": "正式文件",
+   "deadline": "",
+   "summary": "今年二季度以来，2027年度机制电价竞价陆续启动。截至目前，全国已有26个省级电网/省份启动2027年机制电价竞价，只有安徽、宁夏、山东三省未启动竞价。 纵观26个省的2027年竞价细则，基本呈现三个",
+   "in_brief": false,
+   "official": false
+  },
+  {
+   "id": "124c2e136632",
+   "date": "2026-12-05",
+   "title": "明星电力(600101):四川明星电力股份有限公司关于召开2026年第三次临时股东会的通知",
+   "url": "https://www.cfi.net.cn/p20261204001216.html",
+   "origin": "中财网",
+   "policy_type": "正式文件",
+   "deadline": "",
+   "summary": "明星电力(600101):四川明星电力股份有限公司关于召开2026年第三次临时股东会的通知- CFi.CN 中财网 明星电力(600101):四川明星电力股份有限公司关于召开2026年第三次临时股东会",
+   "in_brief": false,
+   "official": false
+  },
+  {
+   "id": "93b6a0c2b275",
+   "date": "2026-12-05",
+   "title": "云南“十五五”能源规划：2030年储能超12GW，因地制宜推广构网型长时储能技术应用！",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB4Uzc4UGllSjBsdkdPcVZGZl9uWGRsTGp0TE9HR2lhZEtPUFBqRDU5bXBPSVotWWh6YWctNGMwT0ZPVzV0VWI0eU9hQmJBdEVFQ3c?oc=5",
+   "origin": "世纪新能源网",
+   "policy_type": "正式文件",
+   "deadline": "",
+   "summary": "",
+   "in_brief": false,
+   "official": false
+  },
+  {
+   "id": "f313d56e8a44",
+   "date": "2026-12-05",
+   "title": "云南新型能源体系“十五五”规划：新增40GW新能源，推进“风光火（储）一体化”基地建设",
+   "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE80SlFHTUF4TmVMekhkUENfNHJQQ0d1dElKcU1iTEhOaFc0eTEzX3VMS1B6M1dFY1RfTVF6NFpSdm1SVVZQekJZLXhuNjY4UnlfV3VKRzVQNXlfWXc?oc=5",
+   "origin": "国际风电网",
+   "policy_type": "正式文件",
+   "deadline": "",
+   "summary": "",
+   "in_brief": false,
+   "official": false
+  }
+ ],
+ "announcements": [
+  {
+   "id": "89aed45cd28c",
+   "code": "600995",
+   "name": "南网储能",
+   "title": "南方电网储能股份有限公司关于投资建设贵州水城抽水蓄能电站的公告",
+   "url": "http://static.cninfo.com.cn/finalpage/2026-12-04/1225706071.PDF",
+   "published": "2026-12-03T16:00:00+00:00",
+   "origin": "关键词·储能",
+   "level": "important"
+  },
+  {
+   "id": "a52039298072",
+   "code": "600995",
+   "name": "南网储能",
+   "title": "南方电网储能股份有限公司关于以集中竞价交易方式回购股份的预案",
+   "url": "http://static.cninfo.com.cn/finalpage/2026-12-04/1225706075.PDF",
+   "published": "2026-12-03T16:00:00+00:00",
+   "origin": "关键词·储能",
+   "level": "important"
+  },
+  {
+   "id": "3c86cf61fceb",
+   "code": "601985",
+   "name": "中国核电",
+   "title": "中国核电关于设立中核（漳州）核电有限公司的公告",
+   "url": "http://static.cninfo.com.cn/finalpage/2026-12-04/1225706523.PDF",
+   "published": "2026-12-03T16:00:00+00:00",
+   "origin": "关键词·核电",
+   "level": "important"
+  },
+  {
+   "id": "e7b1833c8e56",
+   "code": "601985",
+   "name": "中国核电",
+   "title": "中国核电关于审计机构变更项目合伙人及签字会计师的公告",
+   "url": "http://static.cninfo.com.cn/finalpage/2026-12-04/1225706526.PDF",
+   "published": "2026-12-03T16:00:00+00:00",
+   "origin": "关键词·核电",
+   "level": "important"
+  },
+  {
+   "id": "cb3ac3ca0774",
+   "code": "00836",
+   "name": "华润电力",
+   "title": "提名委员会工作规则",
+   "url": "http://static.cninfo.com.cn/finalpage/2026-12-04/1225708810.PDF",
+   "published": "2026-12-04T09:46:10+00:00",
+   "origin": "关注股票",
+   "level": "other",
+   "stock": "hk00836"
+  },
+  {
+   "id": "a38d5e520b93",
+   "code": "00836",
+   "name": "华润电力",
+   "title": "薪酬委员会工作规则",
+   "url": "http://static.cninfo.com.cn/finalpage/2026-12-04/1225708785.PDF",
+   "published": "2026-12-04T09:46:10+00:00",
+   "origin": "关注股票",
+   "level": "other",
+   "stock": "hk00836"
+  },
+  {
+   "id": "00880f10e59d",
+   "code": "600406",
+   "name": "国电南瑞",
+   "title": "国电南瑞关于选举公司第九届董事会职工董事的公告",
+   "url": "http://static.cninfo.com.cn/finalpage/2026-12-03/1225702350.PDF",
+   "published": "2026-12-02T16:00:00+00:00",
+   "origin": "关注股票",
+   "level": "other",
+   "stock": "sh600406"
+  }
+ ],
+ "key_numbers": [],
+ "indicators": [
+  {
+   "name": "全国碳市场收盘价",
+   "unit": "元/吨",
+   "source": "全国碳排放权交易市场每日收盘价（新闻报道）",
+   "freq": "day",
+   "date": "2026-12-04",
+   "value": 90.66,
+   "prev": 86.74,
+   "change": 3.92,
+   "change_pct": 4.52,
+   "core": true,
+   "series": [
+    [
+     "2026-10-15",
+     97.18
+    ],
+    [
+     "2026-10-16",
+     97.56
+    ],
+    [
+     "2026-10-19",
+     97.85
+    ],
+    [
+     "2026-10-21",
+     98.15
+    ],
+    [
+     "2026-10-22",
+     96.66
+    ],
+    [
+     "2026-10-23",
+     95.79
+    ],
+    [
+     "2026-10-26",
+     95.08
+    ],
+    [
+     "2026-10-27",
+     94.92
+    ],
+    [
+     "2026-10-29",
+     95.53
+    ],
+    [
+     "2026-10-30",
+     95.08
+    ],
+    [
+     "2026-11-02",
+     95.32
+    ],
+    [
+     "2026-11-05",
+     94.7
+    ],
+    [
+     "2026-11-06",
+     94.4
+    ],
+    [
+     "2026-11-09",
+     93.36
+    ],
+    [
+     "2026-11-10",
+     91.93
+    ],
+    [
+     "2026-11-12",
+     92.41
+    ],
+    [
+     "2026-11-13",
+     93.55
+    ],
+    [
+     "2026-11-16",
+     92.67
+    ],
+    [
+     "2026-11-17",
+     92.04
+    ],
+    [
+     "2026-11-18",
+     91.31
+    ],
+    [
+     "2026-11-19",
+     91.13
+    ],
+    [
+     "2026-11-23",
+     90.15
+    ],
+    [
+     "2026-11-24",
+     89.91
+    ],
+    [
+     "2026-11-25",
+     88.93
+    ],
+    [
+     "2026-11-26",
+     87.97
+    ],
+    [
+     "2026-11-27",
+     87.26
+    ],
+    [
+     "2026-11-30",
+     87.01
+    ],
+    [
+     "2026-12-01",
+     85.39
+    ],
+    [
+     "2026-12-02",
+     86.74
+    ],
+    [
+     "2026-12-04",
+     90.66
+    ]
+   ]
+  },
+  {
+   "name": "布伦特原油",
+   "unit": "美元/桶",
+   "source": "新浪财经 国际期货连续合约",
+   "freq": "day",
+   "date": "2026-12-05",
+   "value": 90.776,
+   "prev": 92.839,
+   "change": -2.063,
+   "change_pct": -2.22,
+   "core": true,
+   "series": [
+    [
+     "2026-11-12",
+     94.139
+    ],
+    [
+     "2026-11-13",
+     96.215
+    ],
+    [
+     "2026-11-14",
+     96.366
+    ],
+    [
+     "2026-11-16",
+     96.467
+    ],
+    [
+     "2026-11-17",
+     92.092
+    ],
+    [
+     "2026-11-18",
+     92.523
+    ],
+    [
+     "2026-11-19",
+     91.838
+    ],
+    [
+     "2026-11-20",
+     92.601
+    ],
+    [
+     "2026-11-21",
+     92.628
+    ],
+    [
+     "2026-11-23",
+     92.204
+    ],
+    [
+     "2026-11-24",
+     86.298
+    ],
+    [
+     "2026-11-25",
+     87.446
+    ],
+    [
+     "2026-11-26",
+     91.114
+    ],
+    [
+     "2026-11-27",
+     92.339
+    ],
+    [
+     "2026-11-28",
+     90.697
+    ],
+    [
+     "2026-11-30",
+     91.785
+    ],
+    [
+     "2026-12-01",
+     91.438
+    ],
+    [
+     "2026-12-02",
+     94.931
+    ],
+    [
+     "2026-12-03",
+     95.145
+    ],
+    [
+     "2026-12-04",
+     92.839
+    ],
+    [
+     "2026-12-05",
+     90.776
+    ]
+   ]
+  },
+  {
+   "name": "全社会用电量累计同比",
+   "unit": "%",
+   "source": "国家能源局月度发布（新闻报道）",
+   "freq": "month",
+   "date": "2026-10",
+   "value": 3.7,
+   "prev": 3.9,
+   "change": -0.2,
+   "change_pct": null,
+   "core": true,
+   "series": [
+    [
+     "2026-09",
+     3.9
+    ],
+    [
+     "2026-10",
+     3.7
+    ]
+   ]
+  },
+  {
+   "name": "美国天然气",
+   "unit": "美元/百万英热",
+   "source": "新浪财经 国际期货连续合约",
+   "freq": "day",
+   "date": "2026-12-05",
+   "value": 3.553,
+   "prev": 3.687,
+   "change": -0.134,
+   "change_pct": -3.63,
+   "core": true,
+   "series": [
+    [
+     "2026-11-12",
+     3.667
+    ],
+    [
+     "2026-11-13",
+     3.701
+    ],
+    [
+     "2026-11-14",
+     3.616
+    ],
+    [
+     "2026-11-16",
+     3.514
+    ],
+    [
+     "2026-11-17",
+     3.498
+    ],
+    [
+     "2026-11-18",
+     3.55
+    ],
+    [
+     "2026-11-19",
+     3.777
+    ],
+    [
+     "2026-11-20",
+     3.672
+    ],
+    [
+     "2026-11-21",
+     3.791
+    ],
+    [
+     "2026-11-23",
+     3.617
+    ],
+    [
+     "2026-11-24",
+     3.545
+    ],
+    [
+     "2026-11-25",
+     3.716
+    ],
+    [
+     "2026-11-26",
+     3.681
+    ],
+    [
+     "2026-11-27",
+     3.606
+    ],
+    [
+     "2026-11-28",
+     3.482
+    ],
+    [
+     "2026-11-30",
+     3.45
+    ],
+    [
+     "2026-12-01",
+     3.432
+    ],
+    [
+     "2026-12-02",
+     3.575
+    ],
+    [
+     "2026-12-03",
+     3.492
+    ],
+    [
+     "2026-12-04",
+     3.687
+    ],
+    [
+     "2026-12-05",
+     3.553
+    ]
+   ]
+  }
+ ],
+ "source_stats": {
+  "能源局·通知": 1,
+  "能源局·公告": 1,
+  "能源局·最新文件": 2,
+  "能源局·解读": 1,
+  "能源局·项目核准": 1,
+  "能源局·工作动态": 0,
+  "能源局·能源要闻": 5,
+  "国家发改委·新闻发布": 0,
+  "国家发改委·政策通知": 2,
+  "生态环境部": 0,
+  "中国能源新闻网": 59,
+  "中电新闻·头条": 0,
+  "中电新闻·电力": 1,
+  "中电新闻·新能源": 0,
+  "中电新闻·企业": 0,
+  "中电新闻·地方": 1,
+  "中电新闻·行业": 3,
+  "中电新闻·能源监管": 0,
+  "中电新闻·国际": 1,
+  "搜索·电力政策": 36,
+  "搜索·电价": 27,
+  "搜索·电力市场": 21,
+  "搜索·储能": 63,
+  "搜索·新能源": 21,
+  "搜索·电网": 18,
+  "搜索·发电集团": 61,
+  "搜索·核电氢能": 42,
+  "搜索·虚拟电厂": 17,
+  "搜索·北极星电力网": 0,
+  "Global·Power": 52,
+  "Utility Dive": 10,
+  "政策·广东": 1,
+  "政策·山东": 1,
+  "政策·江苏": 2,
+  "政策·浙江": 1,
+  "政策·内蒙古": 1
+ },
+ "source_raw": {
+  "能源局·项目核准": 15,
+  "能源局·通知": 15,
+  "能源局·解读": 15,
+  "能源局·工作动态": 15,
+  "能源局·公告": 15,
+  "能源局·最新文件": 15,
+  "能源局·能源要闻": 15,
+  "国家发改委·新闻发布": 25,
+  "国家发改委·政策通知": 56,
+  "生态环境部": 6,
+  "中电新闻·电力": 15,
+  "中电新闻·新能源": 15,
+  "中电新闻·企业": 15,
+  "中电新闻·行业": 14,
+  "中电新闻·能源监管": 15,
+  "中电新闻·国际": 15,
+  "中电新闻·头条": 14,
+  "Utility Dive": 10,
+  "中国能源新闻网": 144,
+  "中电新闻·地方": 15
+ },
+ "source_alerts": [],
+ "notes": [],
+ "article_stats": {
+  "decoded": 36,
+  "decode_failed": 0,
+  "text": 36
+ },
+ "site_url": "https://zyrrr-thu.github.io/power-brief/",
+ "usage": {},
+ "schema": 1
+}
