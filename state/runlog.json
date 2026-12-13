@@ -1,23 +1,5 @@
 [
  {
-  "time": "2026-11-18T03:54:50+00:00",
-  "version": "2.2.0",
-  "runner": "github",
-  "trigger": "schedule",
-  "run_id": "44233605905",
-  "run_url": "https://github.com/zyrrr-THU/power-brief/actions/runs/44233605905",
-  "date": "2026-11-18",
-  "ok": true,
-  "items": 20,
-  "mode": "rule",
-  "provider": "",
-  "tokens": 0,
-  "notes": [
-   "连续 3 天无数据的来源：能源局·公告、能源局·项目核准、能源局·能源要闻、国家发改委·新闻发布、生态环境部"
-  ],
-  "push": "pushplus:失败"
- },
- {
   "time": "2026-11-19T03:53:31+00:00",
   "version": "2.2.0",
   "runner": "github",
@@ -485,6 +467,22 @@
   "run_id": "48971571103",
   "run_url": "https://github.com/zyrrr-THU/power-brief/actions/runs/48971571103",
   "date": "2026-12-12",
+  "ok": true,
+  "items": 20,
+  "mode": "rule",
+  "provider": "",
+  "tokens": 0,
+  "notes": [],
+  "push": "pushplus:失败"
+ },
+ {
+  "time": "2026-12-13T09:49:23+00:00",
+  "version": "2.2.1",
+  "runner": "github",
+  "trigger": "schedule",
+  "run_id": "49094702956",
+  "run_url": "https://github.com/zyrrr-THU/power-brief/actions/runs/49094702956",
+  "date": "2026-12-13",
   "ok": true,
   "items": 20,
   "mode": "rule",
