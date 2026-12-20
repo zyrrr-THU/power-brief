@@ -631,15 +631,19 @@
    "unit": "%",
    "source": "国家能源局月度发布（新闻报道）",
    "freq": "month",
-   "date": "2026-10",
-   "value": 1.6,
-   "prev": null,
-   "change": null,
+   "date": "2026-11",
+   "value": 4.3,
+   "prev": 1.6,
+   "change": 2.7,
    "change_pct": null,
    "series": [
     [
      "2026-10",
      1.6
+    ],
+    [
+     "2026-11",
+     4.3
     ]
    ],
    "core": false
