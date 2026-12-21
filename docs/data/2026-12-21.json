@@ -1,0 +1,1562 @@
+{
+ "version": "2.2.1",
+ "date": "2026-12-21",
+ "mode": "rule",
+ "provider": null,
+ "highlights": [
+  "三门核电3号机组启动首次装料",
+  "四川居民阶梯电价政策即将调整",
+  "便宜电价藏套路，线下返利埋风险"
+ ],
+ "concept": {
+  "term": "分时电价",
+  "explain": "一天按峰、平、谷时段收不同电价，引导用户把用电挪到低谷时段。"
+ },
+ "stocks": [
+  {
+   "code": "sh600900",
+   "name": "长江电力",
+   "group": "水电",
+   "price": 30.3,
+   "pct": -0.46,
+   "trend5": [
+    30.62,
+    30.67,
+    30.37,
+    30.44,
+    30.3
+   ],
+   "week_pct": -0.98,
+   "alert": false,
+   "market": "A股",
+   "time": "20261221093556",
+   "news": [],
+   "anns": []
+  },
+  {
+   "code": "sh600011",
+   "name": "华能国际",
+   "group": "火电",
+   "price": 7.4,
+   "pct": -1.46,
+   "trend5": [
+    7.6,
+    7.62,
+    7.49,
+    7.51,
+    7.4
+   ],
+   "week_pct": -2.63,
+   "alert": false,
+   "market": "A股",
+   "time": "20261221093554",
+   "news": [],
+   "anns": [
+    "6b2fa043832e",
+    "e6b5e54f82d8",
+    "6369436f89dc"
+   ]
+  },
+  {
+   "code": "sh600795",
+   "name": "国电电力",
+   "group": "火电",
+   "price": 5.27,
+   "pct": -1.31,
+   "trend5": [
+    5.39,
+    5.32,
+    5.33,
+    5.34,
+    5.27
+   ],
+   "week_pct": -1.31,
+   "alert": false,
+   "market": "A股",
+   "time": "20261221093556",
+   "news": [],
+   "anns": []
+  },
+  {
+   "code": "sh600027",
+   "name": "华电国际",
+   "group": "火电",
+   "price": 4.98,
+   "pct": -1.19,
+   "trend5": [
+    5.11,
+    5.09,
+    5.05,
+    5.04,
+    4.98
+   ],
+   "week_pct": -3.3,
+   "alert": false,
+   "market": "A股",
+   "time": "20261221093554",
+   "news": [],
+   "anns": []
+  },
+  {
+   "code": "sh601991",
+   "name": "大唐发电",
+   "group": "火电",
+   "price": 4.39,
+   "pct": -0.45,
+   "trend5": [
+    4.53,
+    4.36,
+    4.33,
+    4.41,
+    4.39
+   ],
+   "week_pct": -9.48,
+   "alert": false,
+   "market": "A股",
+   "time": "20261221093554",
+   "news": [],
+   "anns": []
+  },
+  {
+   "code": "sh601985",
+   "name": "中国核电",
+   "group": "核电",
+   "price": 9.48,
+   "pct": -1.46,
+   "trend5": [
+    9.89,
+    9.75,
+    9.7,
+    9.62,
+    9.48
+   ],
+   "week_pct": -1.96,
+   "alert": false,
+   "market": "A股",
+   "time": "20261221093554",
+   "news": [],
+   "anns": []
+  },
+  {
+   "code": "sz003816",
+   "name": "中国广核",
+   "group": "核电",
+   "price": 4.62,
+   "pct": -1.07,
+   "trend5": [
+    4.89,
+    4.83,
+    4.69,
+    4.67,
+    4.62
+   ],
+   "week_pct": -3.75,
+   "alert": false,
+   "market": "A股",
+   "time": "20261221093554",
+   "news": [],
+   "anns": []
+  },
+  {
+   "code": "sh600905",
+   "name": "三峡能源",
+   "group": "新能源",
+   "price": 3.09,
+   "pct": 0.0,
+   "trend5": [
+    3.11,
+    3.13,
+    3.16,
+    3.09,
+    3.09
+   ],
+   "week_pct": -0.96,
+   "alert": false,
+   "market": "A股",
+   "time": "20261221093555",
+   "news": [],
+   "anns": []
+  },
+  {
+   "code": "sh601012",
+   "name": "隆基绿能",
+   "group": "新能源",
+   "price": 10.64,
+   "pct": 0.76,
+   "trend5": [
+    10.63,
+    10.8,
+    10.6,
+    10.56,
+    10.64
+   ],
+   "week_pct": -1.66,
+   "alert": false,
+   "market": "A股",
+   "time": "20261221093553",
+   "news": [],
+   "anns": []
+  },
+  {
+   "code": "sz300274",
+   "name": "阳光电源",
+   "group": "储能/逆变器",
+   "price": 66.76,
+   "pct": 0.83,
+   "trend5": [
+    67.46,
+    67.37,
+    66.69,
+    66.21,
+    66.76
+   ],
+   "week_pct": -2.07,
+   "alert": false,
+   "market": "A股",
+   "time": "20261221093554",
+   "news": [],
+   "anns": []
+  },
+  {
+   "code": "sz300750",
+   "name": "宁德时代",
+   "group": "储能/电池",
+   "price": 207.39,
+   "pct": 1.02,
+   "trend5": [
+    205.3,
+    206.16,
+    206.73,
+    205.3,
+    207.39
+   ],
+   "week_pct": -0.22,
+   "alert": false,
+   "market": "A股",
+   "time": "20261221093554",
+   "news": [],
+   "anns": []
+  },
+  {
+   "code": "sh600406",
+   "name": "国电南瑞",
+   "group": "电网设备",
+   "price": 25.06,
+   "pct": -0.12,
+   "trend5": [
+    25.24,
+    25.2,
+    25.05,
+    25.09,
+    25.06
+   ],
+   "week_pct": -0.56,
+   "alert": false,
+   "market": "A股",
+   "time": "20261221093553",
+   "news": [],
+   "anns": []
+  },
+  {
+   "code": "hk00836",
+   "name": "华润电力",
+   "group": "港股",
+   "price": 19.4,
+   "pct": 0.0,
+   "trend5": [
+    19.38,
+    19.41,
+    19.39,
+    19.4,
+    19.51
+   ],
+   "week_pct": 0.05,
+   "alert": false,
+   "market": "港股",
+   "time": "2026/12/21 09:20:14",
+   "news": [],
+   "anns": []
+  },
+  {
+   "code": "hk01816",
+   "name": "中广核电力",
+   "group": "港股",
+   "price": 3.3,
+   "pct": 0.15,
+   "trend5": [
+    3.285,
+    3.29,
+    3.19,
+    3.295,
+    3.27
+   ],
+   "week_pct": -0.6,
+   "alert": false,
+   "market": "港股",
+   "time": "2026/12/21 09:20:14",
+   "news": [],
+   "anns": []
+  },
+  {
+   "code": "hk00916",
+   "name": "龙源电力",
+   "group": "港股",
+   "price": 5.04,
+   "pct": -0.59,
+   "trend5": [
+    5.26,
+    5.17,
+    5.085,
+    5.07,
+    5.03
+   ],
+   "week_pct": -3.54,
+   "alert": false,
+   "market": "港股",
+   "time": "2026/12/21 09:20:14",
+   "news": [],
+   "anns": []
+  }
+ ],
+ "items": [
+  {
+   "id": "8d1534c5247c",
+   "title": "三门核电3号机组启动首次装料",
+   "url": "https://www.cpnn.com.cn/news/dianli2023/202612/t20261220_1934165.html",
+   "source": "中电新闻·电力",
+   "origin": "中电新闻·电力",
+   "published": "2026-12-20T04:00:00+00:00",
+   "category": "新能源与储能",
+   "score": 10.2,
+   "summary": "来源： 中国能源新闻网 时间： 2026-12-20 11:09 中国能源新闻网 讯（ 记者王可）记者从中核集团获悉，12月18日15时10分，由中核集团旗下中国核电投资控股的三门核电3号机组正式启动首次核燃料装载作业，标志着三门核电二期工",
+   "why": "",
+   "terms": [],
+   "watch_hit": [],
+   "coverage": 9,
+   "also": [
+    "TradingView",
+    "东方财富",
+    "中国科技网",
+    "凤凰网"
+   ],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [
+    "核电核准与建设"
+   ],
+   "topic_info": [
+    {
+     "name": "核电核准与建设",
+     "prior": 37,
+     "last": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "id": "3f2eb3175342",
+   "title": "四川居民阶梯电价政策即将调整",
+   "url": "https://www.cpnn.com.cn/news/dfny/202612/t20261218_1934007.html",
+   "source": "中电新闻·地方",
+   "origin": "中电新闻·地方",
+   "published": "2026-12-18T04:00:00+00:00",
+   "category": "政策法规",
+   "score": 8.9,
+   "summary": "来源： 能源中国客户端 时间： 2026-12-18 14:39 注意！每月电费有望少一点啦。2027年1月起，四川居民阶梯电量可以跨月结转。 此前，四川发改委发布《关于调整我省居民阶梯电价政策有关事项的通知》（川发改价格〔2026〕255",
+   "why": "",
+   "terms": [],
+   "watch_hit": [],
+   "coverage": 2,
+   "also": [
+    "凤凰网"
+   ],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [],
+   "topic_info": []
+  },
+  {
+   "id": "98d193166ca7",
+   "title": "便宜电价藏套路，线下返利埋风险",
+   "url": "https://finance.sina.com.cn/roll/2026-12-18/doc-inkepxpf9469749.shtml",
+   "source": "政策·广东",
+   "origin": "新浪财经",
+   "published": "2026-12-18T08:42:35+00:00",
+   "category": "政策法规",
+   "score": 8.9,
+   "summary": "本文字数：2042，阅读时长大约4分钟 当前正值2027年度售电合同签订窗口期，售电市场风险提示密集落地，“阴阳合同”“线下返利”等灰色操作成为监管重点。 近日，广西电力交易中心发布《关于规范开展广西电力市场2027年度交易的提示》，明确发",
+   "why": "",
+   "terms": [
+    {
+     "term": "电力交易中心",
+     "explain": "组织电力市场交易的机构，有北京、广州两个国家级中心和各省交易中心。"
+    }
+   ],
+   "watch_hit": [],
+   "coverage": 2,
+   "also": [
+    "21财经"
+   ],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [],
+   "topic_info": []
+  },
+  {
+   "id": "30cf13e33037",
+   "title": "售电新规出台，竞争不能只比电价_国内经济",
+   "url": "https://finance.stockstar.com/IG2026121900006204.shtml",
+   "source": "政策·广东",
+   "origin": "证券之星",
+   "published": "2026-12-19T03:24:21+00:00",
+   "category": "政策法规",
+   "score": 8.9,
+   "summary": "（原标题：售电新规出台，竞争不能只比电价） 2026年12月9日，国家发展改革委、国家能源局、市场监管总局发布新修订的《售电公司管理办法》，将于2027年1月1日起施行。此次修订强化售电公司的运营管理、风险管控和信用管理，推动电力零售市场建",
+   "why": "",
+   "terms": [
+    {
+     "term": "售电公司",
+     "explain": "从市场批发电再卖给用户的中间商，可提供电价套餐、节能等增值服务。"
+    }
+   ],
+   "watch_hit": [],
+   "coverage": 2,
+   "also": [
+    "ThePaper.cn"
+   ],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [],
+   "topic_info": []
+  },
+  {
+   "id": "f0ebd7cbddd3",
+   "title": "苏南容量最大储能电站一次性并网成功！易储数智铸就长三角工业带储能新标杆",
+   "url": "https://mchuneng.in-en.com/html/chunengy-60969.shtml",
+   "source": "搜索·储能",
+   "origin": "国际储能网",
+   "published": "2026-12-21T00:55:57+00:00",
+   "category": "市场与电价",
+   "score": 8.84,
+   "summary": "",
+   "why": "",
+   "terms": [
+    {
+     "term": "并网",
+     "explain": "电站接入电网开始送电。全容量并网指全部机组都接入。"
+    }
+   ],
+   "watch_hit": [],
+   "coverage": 2,
+   "also": [
+    "碳索储能网"
+   ],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [
+    "新型储能政策与项目"
+   ],
+   "topic_info": [
+    {
+     "name": "新型储能政策与项目",
+     "prior": 70,
+     "last": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "id": "c6031f459f69",
+   "title": "两种技术相结合，三峡集团首个高压直挂构网型储能工程并网成功！",
+   "url": "https://finance.sina.com.cn/wm/2026-12-18/doc-inkeqqmc2461034.shtml",
+   "source": "搜索·储能",
+   "origin": "新浪财经",
+   "published": "2026-12-18T14:38:55+00:00",
+   "category": "新能源与储能",
+   "score": 8.3,
+   "summary": "12月17日，在 零下22摄氏度 的青海省海西州冷湖镇戈壁深处，风机缓缓转动，72台储能预制舱整齐列阵—— 三峡能源 青海海西州50万千瓦风电项目配套储能工程在此成功并网。该 工程规模为200兆瓦/400兆瓦时，是三峡集团首个高压直挂构网型",
+   "why": "",
+   "terms": [
+    {
+     "term": "并网",
+     "explain": "电站接入电网开始送电。全容量并网指全部机组都接入。"
+    }
+   ],
+   "watch_hit": [
+    "三峡"
+   ],
+   "coverage": 4,
+   "also": [
+    "Moomoo",
+    "大河财立方",
+    "手机新浪网"
+   ],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [],
+   "topic_info": []
+  },
+  {
+   "id": "8cc02a368975",
+   "title": "河南煤电容量电价调整至231元/kW·年",
+   "url": "https://m.sohu.com/a/1117456759_122014422?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+   "source": "搜索·电价",
+   "origin": "搜狐网",
+   "published": "2026-12-20T13:30:59+00:00",
+   "category": "市场与电价",
+   "score": 8.19,
+   "summary": "「储能与电力市场」获悉，近日，河南省发改委分布《关于调整我省煤电容量电价标准的通知》，将河南省煤电容量电价调整至231元/千瓦·年，月度标准为 19.25 元/千瓦，自2027年1月1日起执行。此前河南的煤电容量电价标准为165元/千瓦·年",
+   "why": "",
+   "terms": [
+    {
+     "term": "容量电价",
+     "explain": "不按发了多少电付钱，而是按“随时能发电的能力”付钱。用来保证煤电、储能等在新能源多的时代仍有收入，愿意留在系统里当“备胎”。"
+    }
+   ],
+   "watch_hit": [
+    "容量电价"
+   ],
+   "coverage": 1,
+   "also": [],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [
+    "容量电价",
+    "煤电与煤价"
+   ],
+   "topic_info": [
+    {
+     "name": "容量电价",
+     "prior": 16,
+     "last": "2026-12-18"
+    },
+    {
+     "name": "煤电与煤价",
+     "prior": 26,
+     "last": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "id": "fffcbb7ba715",
+   "title": "亿纬锂能\"实证型储能示范电站\"在湖北荆门正式并网",
+   "url": "https://mtz.china.com/touzi/2026/1218/268401.html",
+   "source": "搜索·储能",
+   "origin": "中华网",
+   "published": "2026-12-18T03:30:16+00:00",
+   "category": "新能源与储能",
+   "score": 8.0,
+   "summary": "首页 | 资讯 | 军事 | 汽车 | 游戏 | 科技 | 旅游 | 经济 | 娱乐 | 投资 | 文化 | 守艺中华 | 佛教 | 红木 | 城市 | 韩流 | 信息 | 简读 12 月 17 日，亿纬锂能荆门 49MW/98MWh 储能",
+   "why": "",
+   "terms": [
+    {
+     "term": "并网",
+     "explain": "电站接入电网开始送电。全容量并网指全部机组都接入。"
+    }
+   ],
+   "watch_hit": [],
+   "coverage": 5,
+   "also": [
+    "世纪新能源网",
+    "央广网",
+    "挖贝网",
+    "碳索储能网"
+   ],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [],
+   "topic_info": []
+  },
+  {
+   "id": "a289a1b92f4e",
+   "title": "《湖北、江西、重庆电力备用辅助服务交易实施细则》发布",
+   "url": "https://www.cpnn.com.cn/news/dfny/202612/t20261220_1934166.html",
+   "source": "中电新闻·地方",
+   "origin": "中电新闻·地方",
+   "published": "2026-12-20T04:00:00+00:00",
+   "category": "政策法规",
+   "score": 7.9,
+   "summary": "来源： 中国能源新闻网 时间： 2026-12-20 11:09 《湖北、江西、重庆电力备用辅助服务交易实施细则》发布 中国能源新闻网讯（记者 邱燕超）12月17日，国家能源局华中监管局印发《湖北、江西、重庆电力备用辅助服务交易实施细则》（",
+   "why": "",
+   "terms": [
+    {
+     "term": "辅助服务",
+     "explain": "除了发电本身，为保证电网稳定而提供的“帮忙”服务，如调频（保持50Hz）、调峰（跟着负荷升降出力）、备用等，会单独付费。"
+    }
+   ],
+   "watch_hit": [],
+   "coverage": 1,
+   "also": [],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "正式文件",
+   "deadline": null,
+   "topics": [],
+   "topic_info": []
+  },
+  {
+   "id": "cc59ad706f7a",
+   "title": "11月城乡居民生活用电量同比增速大幅回升",
+   "url": "https://www.cpnn.com.cn/news/hy/202612/t20261220_1934168.html",
+   "source": "中电新闻·行业",
+   "origin": "中电新闻·行业",
+   "published": "2026-12-20T04:00:00+00:00",
+   "category": "市场与电价",
+   "score": 7.9,
+   "summary": "来源： 中国能源新闻网 时间： 2026-12-20 11:09 中国能源新闻网 讯（记者衣韵潼） 1 2 月 19 日，国家能源局发布 1-1 1 月全社会用电量数据，总计消费 98162 亿千瓦时，同比增长 3.7%。其中1 1 月当月",
+   "why": "",
+   "terms": [],
+   "watch_hit": [],
+   "coverage": 1,
+   "also": [],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [
+    "电力供需与用电量"
+   ],
+   "topic_info": [
+    {
+     "name": "电力供需与用电量",
+     "prior": 44,
+     "last": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "id": "19ab4614f185",
+   "title": "一季度146家亏掉6.45亿，售电新规终结 “赌电价”",
+   "url": "http://www.cnenergynews.cn/article/4UVzWHY790C",
+   "source": "中国能源新闻网",
+   "origin": "中国能源新闻网",
+   "published": null,
+   "category": "市场与电价",
+   "score": 7.7,
+   "summary": "",
+   "why": "",
+   "terms": [],
+   "watch_hit": [],
+   "coverage": 1,
+   "also": [],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [],
+   "topic_info": []
+  },
+  {
+   "id": "ad07848ff8b4",
+   "title": "国内核电低碳价值获认可 零碳电力证书将于2027年首发",
+   "url": "https://companies.caixin.com/2026-12-18/102516690.html",
+   "source": "政策·浙江",
+   "origin": "财新",
+   "published": "2026-12-18T02:25:00+00:00",
+   "category": "政策法规",
+   "score": 7.7,
+   "summary": "【财新网】 为探索建立核电低碳价值制度，2027年起国内核电发电量将获得零碳电力证书。12月17日，国家发改委、国家能源局联合印发《关于核发核电零碳电力证书的通知》（下称《通知》），明确了上述证书核发制度。 《通知》明确核电机组将依据发电量",
+   "why": "",
+   "terms": [
+    {
+     "term": "发电量",
+     "explain": "实际发了多少电，单位千瓦时（kWh，即“度”）、亿千瓦时。装机大不等于发电多，还要看利用小时数。"
+    }
+   ],
+   "watch_hit": [],
+   "coverage": 1,
+   "also": [],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [
+    "核电核准与建设",
+    "全国碳市场"
+   ],
+   "topic_info": [
+    {
+     "name": "核电核准与建设",
+     "prior": 37,
+     "last": "2026-12-20"
+    },
+    {
+     "name": "全国碳市场",
+     "prior": 3,
+     "last": "2026-12-18"
+    }
+   ]
+  },
+  {
+   "id": "14e486a16587",
+   "title": "11月全社会用电量同比增长4.3% 增速创下半年来最高丨盘前线索",
+   "url": "https://m.21jingji.com/article/20261221/herald/f4a749bff5623ad7114d50929b851c84.html",
+   "source": "搜索·电价",
+   "origin": "21财经",
+   "published": "2026-12-21T01:13:00+00:00",
+   "category": "市场与电价",
+   "score": 7.67,
+   "summary": "12月19日，据国家能源局数据显示，11月份全社会用电量达8720亿千瓦时，同比增长4.3%，较9月、10月份分别提高3.1和2.8个百分点，为下半年来最高增速。1-11月，全社会用电量累计98162亿千瓦时，同比增长3.7%。其中，充换电",
+   "why": "",
+   "terms": [],
+   "watch_hit": [],
+   "coverage": 1,
+   "also": [],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [
+    "电力供需与用电量"
+   ],
+   "topic_info": [
+    {
+     "name": "电力供需与用电量",
+     "prior": 44,
+     "last": "2026-12-20"
+    }
+   ]
+  },
+  {
+   "id": "72dc02003447",
+   "title": "海兴电力(603556.SH)子公司中标约2.06亿元国家电网项目_公司公告_每日必读",
+   "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB2b0g3X3I0QjkwUlBVZ1k4aVlJam9vMlpYMktTZlEzTzZRSlI0UnM5ejhIb2dMMmkwMngxY3FRQk5BQ0FkcUJWM2NuUlhuV1puaDhEMi1PMW9BbjFNcHl1TWxaeHdOR0luaFVR?oc=5",
+   "source": "搜索·电网",
+   "origin": "证券之星",
+   "published": "2026-12-18T07:55:15+00:00",
+   "category": "电网与技术",
+   "score": 7.1,
+   "summary": "",
+   "why": "",
+   "terms": [],
+   "watch_hit": [
+    "国家电网"
+   ],
+   "coverage": 3,
+   "also": [
+    "上海有色金属网",
+    "凤凰网"
+   ],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [],
+   "topic_info": []
+  },
+  {
+   "id": "b4b9e970ecb3",
+   "title": "国家电投河北公司枣强50兆瓦风电项目全部风机吊装完成",
+   "url": "https://mwind.in-en.com/html/wind-2472837.shtml",
+   "source": "搜索·发电集团",
+   "origin": "国际风电网",
+   "published": "2026-12-21T00:55:53+00:00",
+   "category": "新能源与储能",
+   "score": 6.64,
+   "summary": "",
+   "why": "",
+   "terms": [],
+   "watch_hit": [
+    "国家电投"
+   ],
+   "coverage": 1,
+   "also": [],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [],
+   "topic_info": []
+  },
+  {
+   "id": "f91a0ab0bc29",
+   "title": "怀柔实验室发布新型电力系统发展战略研究报告",
+   "url": "https://www.cpnn.com.cn/news/hy/202612/t20261220_1934167.html",
+   "source": "中电新闻·行业",
+   "origin": "中电新闻·行业",
+   "published": "2026-12-20T04:00:00+00:00",
+   "category": "电网与技术",
+   "score": 6.6,
+   "summary": "来源： 中国能源新闻网 时间： 2026-12-20 11:09 中国能源新闻网讯（记者赵雅晴）12月19日，怀柔实验室在北京举办新型电力系统发展战略研究成果发布会。 会上，由中国工程院院士、怀柔实验室科研团队负责人舒印彪领衔的科研团队发布",
+   "why": "",
+   "terms": [
+    {
+     "term": "新型电力系统",
+     "explain": "以新能源为主体的电力系统，需要大量储能、灵活调节资源和数字化电网来应对风光“看天吃饭”的波动。"
+    }
+   ],
+   "watch_hit": [],
+   "coverage": 2,
+   "also": [
+    "中国能源新闻网"
+   ],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [],
+   "topic_info": []
+  },
+  {
+   "id": "4f7558aff412",
+   "title": "固态储氢破局，氢能两轮车驶入现实",
+   "url": "https://www.ncsti.gov.cn/kjdt/kjrd/202612/t20261221_270379.html",
+   "source": "搜索·核电氢能",
+   "origin": "国际科技创新中心",
+   "published": "2026-12-21T00:29:32+00:00",
+   "category": "新能源与储能",
+   "score": 6.31,
+   "summary": "欢迎访问国际科技创新中心网络服务平台。为了保障您的账户安全并提供更加便捷的服务，平台已启用北京市统一身份认证平台进行登录验证。 请使用您的北京市统一身份认证账号和密码登录本平台，如果您在登录过程中遇到任何问题，请及时与我们联系，联系电话：0",
+   "why": "",
+   "terms": [
+    {
+     "term": "氢能",
+     "explain": "用电解水等方式制取的氢气，可作为储能介质和工业燃料，绿电制的氢称为“绿氢”。"
+    }
+   ],
+   "watch_hit": [],
+   "coverage": 2,
+   "also": [
+    "www.itsdw.cn"
+   ],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [],
+   "topic_info": []
+  },
+  {
+   "id": "beb5fd69be99",
+   "title": "超300亿元项目踩下刹车 锂电投资逻辑彻底变了",
+   "url": "http://www.cnenergynews.cn/article/4UVWbE0qOY8",
+   "source": "中国能源新闻网",
+   "origin": "中国能源新闻网",
+   "published": null,
+   "category": "综合",
+   "score": 5.2,
+   "summary": "",
+   "why": "",
+   "terms": [],
+   "watch_hit": [],
+   "coverage": 1,
+   "also": [],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [],
+   "topic_info": []
+  },
+  {
+   "id": "8011a73f9c4b",
+   "title": "以能源之稳托举经济上扬曲线",
+   "url": "http://www.cnenergynews.cn/article/4UVzNOKESZ8",
+   "source": "中国能源新闻网",
+   "origin": "中国能源新闻网",
+   "published": null,
+   "category": "综合",
+   "score": 5.2,
+   "summary": "",
+   "why": "",
+   "terms": [],
+   "watch_hit": [],
+   "coverage": 1,
+   "also": [],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [],
+   "topic_info": []
+  },
+  {
+   "id": "f309d6ad1a4c",
+   "title": "草原也能就近充电！内蒙古呼伦贝尔充电网络延伸到牧区",
+   "url": "http://www.cnenergynews.cn/article/4URI0vWYU9b",
+   "source": "中国能源新闻网",
+   "origin": "中国能源新闻网",
+   "published": null,
+   "category": "电网与技术",
+   "score": 5.2,
+   "summary": "",
+   "why": "",
+   "terms": [],
+   "watch_hit": [],
+   "coverage": 1,
+   "also": [],
+   "importance": null,
+   "lang": "zh",
+   "policy_type": "",
+   "deadline": null,
+   "topics": [],
+   "topic_info": []
+  }
+ ],
+ "policy": [
+  {
+   "id": "a289a1b92f4e",
+   "date": "2026-12-21",
+   "title": "《湖北、江西、重庆电力备用辅助服务交易实施细则》发布",
+   "url": "https://www.cpnn.com.cn/news/dfny/202612/t20261220_1934166.html",
+   "origin": "中电新闻·地方",
+   "policy_type": "正式文件",
+   "deadline": "",
+   "summary": "来源： 中国能源新闻网 时间： 2026-12-20 11:09 《湖北、江西、重庆电力备用辅助服务交易实施细则》发布 中国能源新闻网讯（记者 邱燕超）12月17日，国家能源局华中监管局印发《湖北、江西、重庆电力备用辅助服务交易实施细则》（",
+   "in_brief": true,
+   "official": false
+  },
+  {
+   "id": "dc7dc40204bf",
+   "date": "2026-12-21",
+   "title": "《福建省电力中长期市场交易实施细则（2026年第四次修订版）》发布",
+   "url": "https://power.in-en.com/html/power-2482481.shtml",
+   "origin": "国际能源网",
+   "policy_type": "正式文件",
+   "deadline": "",
+   "summary": "",
+   "in_brief": false,
+   "official": false
+  },
+  {
+   "id": "acac2b5df43c",
+   "date": "2026-12-21",
+   "title": "《广西电力市场注册管理实施细则（2026 年 V2.0版）》等3份实施细则发布",
+   "url": "https://power.in-en.com/html/power-2482488.shtml",
+   "origin": "国际能源网",
+   "policy_type": "正式文件",
+   "deadline": "",
+   "summary": "",
+   "in_brief": false,
+   "official": false
+  },
+  {
+   "id": "2df6f3d57ce6",
+   "date": "2026-12-21",
+   "title": "核电板块集体上涨 中广核矿业（01164）升2.26% 十三部门正式印发核技术应用产业指导意见-证券之星",
+   "url": "https://hk.stockstar.com/IG2026121800011007.shtml",
+   "origin": "证券之星",
+   "policy_type": "正式文件",
+   "deadline": "",
+   "summary": "（原标题：核电板块集体上涨 中广核矿业（01164）升2.26% 十三部门正式印发核技术应用产业指导意见） 金吾财讯 | 核电板块集体上涨，截至发稿，中广核矿业（01164）涨2.26%，中广核电力（",
+   "in_brief": false,
+   "official": false
+  },
+  {
+   "id": "29a4d451db24",
+   "date": "2026-12-21",
+   "title": "上海市经济信息化委市发展改革委关于印发《2027年上海市电力直接交易年度工作方案》的通知",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA0RVJaQkNuYTNRVUh0VDc2OHVQa1lGYjg2Y3FMTXVNZ0JMMlpJTVREcWstOGtrR2tSd3BrZ1Jmb0NkcUlNYURrdTNoaW5iVURyQ0J4Y214UEQxeVhy?oc=5",
+   "origin": "国际能源网",
+   "policy_type": "正式文件",
+   "deadline": "",
+   "summary": "",
+   "in_brief": false,
+   "official": false
+  },
+  {
+   "id": "8806759b1003",
+   "date": "2026-12-21",
+   "title": "抢占氢能与新型储能未来新赛道！《吉林省现代化产业体系“十五五”规划》印发",
+   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBQZkhqU0Y2TFJ2WmhLU0RhZU93akJzOFE1VXZxUlAzbWR6LUc5VGtTbWpSZWxablFFc3FUSmRlUVBla25SUHhBZFlWemdzLTJTSzBsRg?oc=5",
+   "origin": "世纪新能源网",
+   "policy_type": "正式文件",
+   "deadline": "",
+   "summary": "",
+   "in_brief": false,
+   "official": false
+  },
+  {
+   "id": "8cc686335355",
+   "date": "2026-12-21",
+   "title": "上海｜2027年上海直接交易年度方案：同一实控人售电公司年签约上限130亿千瓦时",
+   "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNMTM1T1N0cUU1Y3p4SkVLTWc1Y19ydmpEQjBRMTR5VXBrRzhuclF4QmZ6NUF6TmF6NjE3cTJvWWdNX0ZBSEJwYXhXNURZSEFHY25nN3BTSVJUS093aVRWMktmY09ZRzFqWjN5WWpmNzZXUEI0YXdEbHhudlRWUHdhXzVxb1ZBa2M?oc=5",
+   "origin": "新浪财经",
+   "policy_type": "正式文件",
+   "deadline": "",
+   "summary": "",
+   "in_brief": false,
+   "official": false
+  }
+ ],
+ "announcements": [
+  {
+   "id": "b6abfba4f471",
+   "code": "600979",
+   "name": "广安爱众",
+   "title": "四川广安爱众股份有限公司关于控股子公司所属水电站按要求清理退出的进展公告",
+   "url": "http://static.cninfo.com.cn/finalpage/2026-12-21/1225735523.PDF",
+   "published": "2026-12-20T16:00:00+00:00",
+   "origin": "关键词·电站",
+   "level": "important"
+  },
+  {
+   "id": "53c3afe08f60",
+   "code": "002053",
+   "name": "云南能投",
+   "title": "云南能源投资股份有限公司关于获得临沧市凤庆县名佑风电场及双龙风电场项目开发权的公告",
+   "url": "http://static.cninfo.com.cn/finalpage/2026-12-19/1225733923.PDF",
+   "published": "2026-12-18T16:00:00+00:00",
+   "origin": "关键词·风电",
+   "level": "important"
+  },
+  {
+   "id": "7903a6860cda",
+   "code": "002053",
+   "name": "云南能投",
+   "title": "云南能源投资股份有限公司关于阿谷子风电场（二期）项目获得云南省发展和改革委员会核准批复的公告",
+   "url": "http://static.cninfo.com.cn/finalpage/2026-12-19/1225734091.PDF",
+   "published": "2026-12-18T16:00:00+00:00",
+   "origin": "关键词·风电",
+   "level": "important"
+  },
+  {
+   "id": "6b2fa043832e",
+   "code": "600011",
+   "name": "华能国际",
+   "title": "华能国际关于董事会秘书变更的公告",
+   "url": "http://static.cninfo.com.cn/finalpage/2026-12-19/1225733950.PDF",
+   "published": "2026-12-18T16:00:00+00:00",
+   "origin": "关注股票",
+   "level": "other",
+   "stock": "sh600011"
+  },
+  {
+   "id": "e6b5e54f82d8",
+   "code": "600011",
+   "name": "华能国际",
+   "title": "华能国际第十一届董事会第二十五次会议决议公告",
+   "url": "http://static.cninfo.com.cn/finalpage/2026-12-19/1225733949.PDF",
+   "published": "2026-12-18T16:00:00+00:00",
+   "origin": "关注股票",
+   "level": "other",
+   "stock": "sh600011"
+  },
+  {
+   "id": "6369436f89dc",
+   "code": "600011",
+   "name": "华能国际",
+   "title": "华能国际关于选举职工代表董事的公告",
+   "url": "http://static.cninfo.com.cn/finalpage/2026-12-19/1225733942.PDF",
+   "published": "2026-12-18T16:00:00+00:00",
+   "origin": "关注股票",
+   "level": "other",
+   "stock": "sh600011"
+  }
+ ],
+ "key_numbers": [],
+ "indicators": [
+  {
+   "name": "全国碳市场收盘价",
+   "unit": "元/吨",
+   "source": "全国碳排放权交易市场每日收盘价（新闻报道）",
+   "freq": "day",
+   "date": "2026-12-18",
+   "value": 89.09,
+   "prev": 88.86,
+   "change": 0.23,
+   "change_pct": 0.26,
+   "core": true,
+   "series": [
+    [
+     "2026-10-30",
+     95.08
+    ],
+    [
+     "2026-11-02",
+     95.32
+    ],
+    [
+     "2026-11-05",
+     94.7
+    ],
+    [
+     "2026-11-06",
+     94.4
+    ],
+    [
+     "2026-11-09",
+     93.36
+    ],
+    [
+     "2026-11-10",
+     91.93
+    ],
+    [
+     "2026-11-12",
+     92.41
+    ],
+    [
+     "2026-11-13",
+     93.55
+    ],
+    [
+     "2026-11-16",
+     92.67
+    ],
+    [
+     "2026-11-17",
+     92.04
+    ],
+    [
+     "2026-11-18",
+     91.31
+    ],
+    [
+     "2026-11-19",
+     91.13
+    ],
+    [
+     "2026-11-23",
+     90.15
+    ],
+    [
+     "2026-11-24",
+     89.91
+    ],
+    [
+     "2026-11-25",
+     88.93
+    ],
+    [
+     "2026-11-26",
+     87.97
+    ],
+    [
+     "2026-11-27",
+     87.26
+    ],
+    [
+     "2026-11-30",
+     87.01
+    ],
+    [
+     "2026-12-01",
+     85.39
+    ],
+    [
+     "2026-12-02",
+     86.74
+    ],
+    [
+     "2026-12-04",
+     90.66
+    ],
+    [
+     "2026-12-07",
+     91.74
+    ],
+    [
+     "2026-12-09",
+     90.94
+    ],
+    [
+     "2026-12-10",
+     90.12
+    ],
+    [
+     "2026-12-11",
+     89.98
+    ],
+    [
+     "2026-12-14",
+     90.31
+    ],
+    [
+     "2026-12-15",
+     90.33
+    ],
+    [
+     "2026-12-16",
+     89.37
+    ],
+    [
+     "2026-12-17",
+     88.86
+    ],
+    [
+     "2026-12-18",
+     89.09
+    ]
+   ]
+  },
+  {
+   "name": "布伦特原油",
+   "unit": "美元/桶",
+   "source": "新浪财经 国际期货连续合约",
+   "freq": "day",
+   "date": "2026-12-21",
+   "value": 88.145,
+   "prev": 88.33,
+   "change": -0.185,
+   "change_pct": -0.21,
+   "core": true,
+   "series": [
+    [
+     "2026-11-16",
+     96.467
+    ],
+    [
+     "2026-11-17",
+     92.092
+    ],
+    [
+     "2026-11-18",
+     92.523
+    ],
+    [
+     "2026-11-19",
+     91.838
+    ],
+    [
+     "2026-11-20",
+     92.601
+    ],
+    [
+     "2026-11-21",
+     92.628
+    ],
+    [
+     "2026-11-23",
+     92.204
+    ],
+    [
+     "2026-11-24",
+     86.298
+    ],
+    [
+     "2026-11-25",
+     87.446
+    ],
+    [
+     "2026-11-26",
+     91.114
+    ],
+    [
+     "2026-11-27",
+     92.339
+    ],
+    [
+     "2026-11-28",
+     90.697
+    ],
+    [
+     "2026-11-30",
+     91.785
+    ],
+    [
+     "2026-12-01",
+     91.438
+    ],
+    [
+     "2026-12-02",
+     94.931
+    ],
+    [
+     "2026-12-03",
+     95.145
+    ],
+    [
+     "2026-12-04",
+     92.839
+    ],
+    [
+     "2026-12-05",
+     90.776
+    ],
+    [
+     "2026-12-07",
+     92.956
+    ],
+    [
+     "2026-12-08",
+     90.53
+    ],
+    [
+     "2026-12-09",
+     90.898
+    ],
+    [
+     "2026-12-10",
+     89.947
+    ],
+    [
+     "2026-12-11",
+     85.038
+    ],
+    [
+     "2026-12-12",
+     84.433
+    ],
+    [
+     "2026-12-14",
+     86.146
+    ],
+    [
+     "2026-12-16",
+     83.028
+    ],
+    [
+     "2026-12-17",
+     87.544
+    ],
+    [
+     "2026-12-18",
+     87.549
+    ],
+    [
+     "2026-12-19",
+     88.33
+    ],
+    [
+     "2026-12-21",
+     88.145
+    ]
+   ]
+  },
+  {
+   "name": "全社会用电量累计同比",
+   "unit": "%",
+   "source": "国家能源局月度发布（新闻报道）",
+   "freq": "month",
+   "date": "2026-11",
+   "value": 3.7,
+   "prev": 3.7,
+   "change": 0.0,
+   "change_pct": null,
+   "core": true,
+   "series": [
+    [
+     "2026-09",
+     3.9
+    ],
+    [
+     "2026-10",
+     3.7
+    ],
+    [
+     "2026-11",
+     3.7
+    ]
+   ]
+  },
+  {
+   "name": "美国天然气",
+   "unit": "美元/百万英热",
+   "source": "新浪财经 国际期货连续合约",
+   "freq": "day",
+   "date": "2026-12-21",
+   "value": 2.288,
+   "prev": 2.318,
+   "change": -0.03,
+   "change_pct": -1.29,
+   "core": true,
+   "series": [
+    [
+     "2026-11-16",
+     3.514
+    ],
+    [
+     "2026-11-17",
+     3.498
+    ],
+    [
+     "2026-11-18",
+     3.55
+    ],
+    [
+     "2026-11-19",
+     3.777
+    ],
+    [
+     "2026-11-20",
+     3.672
+    ],
+    [
+     "2026-11-21",
+     3.791
+    ],
+    [
+     "2026-11-23",
+     3.617
+    ],
+    [
+     "2026-11-24",
+     3.545
+    ],
+    [
+     "2026-11-25",
+     3.716
+    ],
+    [
+     "2026-11-26",
+     3.681
+    ],
+    [
+     "2026-11-27",
+     3.606
+    ],
+    [
+     "2026-11-28",
+     3.482
+    ],
+    [
+     "2026-11-30",
+     3.45
+    ],
+    [
+     "2026-12-01",
+     3.432
+    ],
+    [
+     "2026-12-02",
+     3.575
+    ],
+    [
+     "2026-12-03",
+     3.492
+    ],
+    [
+     "2026-12-04",
+     3.687
+    ],
+    [
+     "2026-12-05",
+     3.553
+    ],
+    [
+     "2026-12-07",
+     3.527
+    ],
+    [
+     "2026-12-08",
+     3.562
+    ],
+    [
+     "2026-12-09",
+     3.59
+    ],
+    [
+     "2026-12-10",
+     3.635
+    ],
+    [
+     "2026-12-11",
+     2.546
+    ],
+    [
+     "2026-12-12",
+     2.546
+    ],
+    [
+     "2026-12-14",
+     2.526
+    ],
+    [
+     "2026-12-16",
+     2.479
+    ],
+    [
+     "2026-12-17",
+     2.432
+    ],
+    [
+     "2026-12-18",
+     2.399
+    ],
+    [
+     "2026-12-19",
+     2.318
+    ],
+    [
+     "2026-12-21",
+     2.288
+    ]
+   ]
+  }
+ ],
+ "source_stats": {
+  "能源局·通知": 4,
+  "能源局·公告": 5,
+  "能源局·最新文件": 8,
+  "能源局·解读": 3,
+  "能源局·项目核准": 0,
+  "能源局·工作动态": 4,
+  "能源局·能源要闻": 4,
+  "国家发改委·新闻发布": 0,
+  "国家发改委·政策通知": 2,
+  "生态环境部": 0,
+  "中国能源新闻网": 51,
+  "中电新闻·头条": 3,
+  "中电新闻·电力": 2,
+  "中电新闻·新能源": 3,
+  "中电新闻·企业": 2,
+  "中电新闻·地方": 7,
+  "中电新闻·行业": 3,
+  "中电新闻·能源监管": 0,
+  "中电新闻·国际": 0,
+  "搜索·电力政策": 39,
+  "搜索·电价": 33,
+  "搜索·电力市场": 36,
+  "搜索·储能": 91,
+  "搜索·新能源": 35,
+  "搜索·电网": 41,
+  "搜索·发电集团": 52,
+  "搜索·核电氢能": 98,
+  "搜索·虚拟电厂": 29,
+  "搜索·北极星电力网": 2,
+  "Global·Power": 71,
+  "Utility Dive": 10,
+  "政策·广东": 3,
+  "政策·山东": 1,
+  "政策·江苏": 1,
+  "政策·浙江": 4,
+  "政策·内蒙古": 1
+ },
+ "source_raw": {
+  "能源局·通知": 15,
+  "能源局·项目核准": 15,
+  "能源局·工作动态": 15,
+  "能源局·公告": 15,
+  "能源局·解读": 15,
+  "能源局·最新文件": 15,
+  "能源局·能源要闻": 15,
+  "国家发改委·新闻发布": 25,
+  "国家发改委·政策通知": 54,
+  "生态环境部": 6,
+  "中电新闻·电力": 15,
+  "中国能源新闻网": 147,
+  "中电新闻·企业": 15,
+  "中电新闻·新能源": 15,
+  "中电新闻·头条": 15,
+  "中电新闻·行业": 15,
+  "中电新闻·国际": 15,
+  "中电新闻·地方": 15,
+  "Utility Dive": 10,
+  "中电新闻·能源监管": 15
+ },
+ "source_alerts": [],
+ "notes": [],
+ "article_stats": {
+  "decoded": 41,
+  "decode_failed": 3,
+  "text": 41
+ },
+ "site_url": "https://zyrrr-thu.github.io/power-brief/",
+ "usage": {},
+ "schema": 1
+}
