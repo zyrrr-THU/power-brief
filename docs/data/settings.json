@@ -1,6 +1,6 @@
 {
  "version": "2.2.1",
- "generated": "2026-12-27T01:57:59+00:00",
+ "generated": "2026-12-28T02:26:15+00:00",
  "effective": {
   "config": {
    "run": {
@@ -1455,13 +1455,13 @@
  },
  "repo": "zyrrr-THU/power-brief",
  "last_run": {
-  "time": "2026-12-27T01:57:59+00:00",
+  "time": "2026-12-28T02:26:15+00:00",
   "version": "2.2.1",
   "runner": "github",
   "trigger": "schedule",
-  "run_id": "52041130162",
-  "run_url": "https://github.com/zyrrr-THU/power-brief/actions/runs/52041130162",
-  "date": "2026-12-27",
+  "run_id": "52209349272",
+  "run_url": "https://github.com/zyrrr-THU/power-brief/actions/runs/52209349272",
+  "date": "2026-12-28",
   "ok": true,
   "items": 20,
   "mode": "rule",
